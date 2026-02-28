@@ -45,34 +45,41 @@ Final Recommendation Response
 
 ##  Project Structure
 
-Go_Native_Project/
+## 📂 Project Structure
+
+```
+LocalBrands_ChatBot/
 │
 ├── data/
-│ ├── products.index
-│ ├── products_meta.json
-│ └── clean_products.json
+│   ├── products.index
+│   ├── products_meta.json
+│   └── clean_products.json
 │
 ├── src/
-│ ├── api/
-│ │ └── main.py
-│ │
-│ ├── core/
-│ │ └── config.py
-│ │
-│ ├── retrieval/
-│ │ └── faiss_retriever.py
-│ │
-│ ├── services/
-│ │ └── recommendation_service.py
-│ │
-│ └── embeddings/
-|    └── embedding_model.py
-|    └── index_builder.py
-|    └── run_build.py
+│   ├── api/
+│   │   └── main.py
+│   │
+│   ├── core/
+│   │   └── config.py
+│   │
+│   ├── retrieval/
+│   │   └── faiss_retriever.py
+│   │
+│   ├── services/
+│   │   └── recommendation_service.py
+│   │
+│   └── embeddings/
+│       ├── embedding_model.py
+│       ├── index_builder.py
+│       └── run_build.py
 │
-├── README.md
+├── scraper/
+│   ├── scraper.py
+│   └── cleaner.py
+│
 ├── requirements.txt
----
+└── README.md
+```
 
 ##  Installation
 
