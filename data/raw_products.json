@@ -1,0 +1,4700 @@
+[
+    {
+        "id": 9773001703707,
+        "name": "017 Denim",
+        "description": "<p><span>Transform your everyday style with our oversized denim jeans. Enjoy ultimate comfort and effortless style with our relaxed-fit, mid-rise denim jeans. Made from premium denim, they offer durability and a flattering silhouette for every body type.</span></p>",
+        "vendor": "Navy",
+        "product_type": "Denim",
+        "created_at": "2024-12-09T15:33:38+02:00",
+        "handle": "017-denim",
+        "variants": [
+            {
+                "variant_id": 49736929575195,
+                "price": "600.00",
+                "available": false,
+                "option1": "Pitch Black",
+                "option2": "30",
+                "option3": null
+            },
+            {
+                "variant_id": 49736929607963,
+                "price": "600.00",
+                "available": false,
+                "option1": "Pitch Black",
+                "option2": "32",
+                "option3": null
+            },
+            {
+                "variant_id": 49736929640731,
+                "price": "600.00",
+                "available": false,
+                "option1": "Pitch Black",
+                "option2": "34",
+                "option3": null
+            },
+            {
+                "variant_id": 49736929673499,
+                "price": "600.00",
+                "available": false,
+                "option1": "Pitch Black",
+                "option2": "36",
+                "option3": null
+            },
+            {
+                "variant_id": 49736930033947,
+                "price": "600.00",
+                "available": false,
+                "option1": "Pitch Black",
+                "option2": "38",
+                "option3": null
+            },
+            {
+                "variant_id": 49736930066715,
+                "price": "600.00",
+                "available": false,
+                "option1": "Pitch Black",
+                "option2": "40",
+                "option3": null
+            },
+            {
+                "variant_id": 49736929313051,
+                "price": "600.00",
+                "available": true,
+                "option1": "Blue",
+                "option2": "30",
+                "option3": null
+            },
+            {
+                "variant_id": 49736929345819,
+                "price": "600.00",
+                "available": true,
+                "option1": "Blue",
+                "option2": "32",
+                "option3": null
+            },
+            {
+                "variant_id": 49736929378587,
+                "price": "600.00",
+                "available": true,
+                "option1": "Blue",
+                "option2": "34",
+                "option3": null
+            },
+            {
+                "variant_id": 49736929411355,
+                "price": "600.00",
+                "available": false,
+                "option1": "Blue",
+                "option2": "36",
+                "option3": null
+            },
+            {
+                "variant_id": 49736929771803,
+                "price": "600.00",
+                "available": false,
+                "option1": "Blue",
+                "option2": "38",
+                "option3": null
+            },
+            {
+                "variant_id": 49736929804571,
+                "price": "600.00",
+                "available": false,
+                "option1": "Blue",
+                "option2": "40",
+                "option3": null
+            },
+            {
+                "variant_id": 49736930099483,
+                "price": "600.00",
+                "available": false,
+                "option1": "Light Blue",
+                "option2": "30",
+                "option3": null
+            },
+            {
+                "variant_id": 49736930132251,
+                "price": "600.00",
+                "available": false,
+                "option1": "Light Blue",
+                "option2": "32",
+                "option3": null
+            },
+            {
+                "variant_id": 49736930165019,
+                "price": "600.00",
+                "available": true,
+                "option1": "Light Blue",
+                "option2": "34",
+                "option3": null
+            },
+            {
+                "variant_id": 49736930197787,
+                "price": "600.00",
+                "available": false,
+                "option1": "Light Blue",
+                "option2": "36",
+                "option3": null
+            },
+            {
+                "variant_id": 49736930230555,
+                "price": "600.00",
+                "available": false,
+                "option1": "Light Blue",
+                "option2": "38",
+                "option3": null
+            },
+            {
+                "variant_id": 49736930263323,
+                "price": "600.00",
+                "available": false,
+                "option1": "Light Blue",
+                "option2": "40",
+                "option3": null
+            },
+            {
+                "variant_id": 49736929181979,
+                "price": "600.00",
+                "available": false,
+                "option1": "Beige",
+                "option2": "30",
+                "option3": null
+            },
+            {
+                "variant_id": 49736929214747,
+                "price": "600.00",
+                "available": false,
+                "option1": "Beige",
+                "option2": "32",
+                "option3": null
+            },
+            {
+                "variant_id": 49736929247515,
+                "price": "600.00",
+                "available": false,
+                "option1": "Beige",
+                "option2": "34",
+                "option3": null
+            },
+            {
+                "variant_id": 49736929280283,
+                "price": "600.00",
+                "available": false,
+                "option1": "Beige",
+                "option2": "36",
+                "option3": null
+            },
+            {
+                "variant_id": 49736929837339,
+                "price": "600.00",
+                "available": false,
+                "option1": "Beige",
+                "option2": "38",
+                "option3": null
+            },
+            {
+                "variant_id": 49736929870107,
+                "price": "600.00",
+                "available": false,
+                "option1": "Beige",
+                "option2": "40",
+                "option3": null
+            },
+            {
+                "variant_id": 49736928919835,
+                "price": "600.00",
+                "available": false,
+                "option1": "Black",
+                "option2": "30",
+                "option3": null
+            },
+            {
+                "variant_id": 49736928952603,
+                "price": "600.00",
+                "available": false,
+                "option1": "Black",
+                "option2": "32",
+                "option3": null
+            },
+            {
+                "variant_id": 49736928985371,
+                "price": "600.00",
+                "available": false,
+                "option1": "Black",
+                "option2": "34",
+                "option3": null
+            },
+            {
+                "variant_id": 49736929018139,
+                "price": "600.00",
+                "available": false,
+                "option1": "Black",
+                "option2": "36",
+                "option3": null
+            },
+            {
+                "variant_id": 49736929706267,
+                "price": "600.00",
+                "available": false,
+                "option1": "Black",
+                "option2": "38",
+                "option3": null
+            },
+            {
+                "variant_id": 49736929739035,
+                "price": "600.00",
+                "available": false,
+                "option1": "Black",
+                "option2": "40",
+                "option3": null
+            },
+            {
+                "variant_id": 49736929050907,
+                "price": "600.00",
+                "available": false,
+                "option1": "Olive",
+                "option2": "30",
+                "option3": null
+            },
+            {
+                "variant_id": 49736929083675,
+                "price": "600.00",
+                "available": false,
+                "option1": "Olive",
+                "option2": "32",
+                "option3": null
+            },
+            {
+                "variant_id": 49736929116443,
+                "price": "600.00",
+                "available": false,
+                "option1": "Olive",
+                "option2": "34",
+                "option3": null
+            },
+            {
+                "variant_id": 49736929149211,
+                "price": "600.00",
+                "available": false,
+                "option1": "Olive",
+                "option2": "36",
+                "option3": null
+            },
+            {
+                "variant_id": 49736929902875,
+                "price": "600.00",
+                "available": false,
+                "option1": "Olive",
+                "option2": "38",
+                "option3": null
+            },
+            {
+                "variant_id": 49736929935643,
+                "price": "600.00",
+                "available": false,
+                "option1": "Olive",
+                "option2": "40",
+                "option3": null
+            },
+            {
+                "variant_id": 49736929444123,
+                "price": "600.00",
+                "available": false,
+                "option1": "Copper Black",
+                "option2": "30",
+                "option3": null
+            },
+            {
+                "variant_id": 49736929476891,
+                "price": "600.00",
+                "available": false,
+                "option1": "Copper Black",
+                "option2": "32",
+                "option3": null
+            },
+            {
+                "variant_id": 49736929509659,
+                "price": "600.00",
+                "available": false,
+                "option1": "Copper Black",
+                "option2": "34",
+                "option3": null
+            },
+            {
+                "variant_id": 49736929542427,
+                "price": "600.00",
+                "available": false,
+                "option1": "Copper Black",
+                "option2": "36",
+                "option3": null
+            },
+            {
+                "variant_id": 49736929968411,
+                "price": "600.00",
+                "available": false,
+                "option1": "Copper Black",
+                "option2": "38",
+                "option3": null
+            },
+            {
+                "variant_id": 49736930001179,
+                "price": "600.00",
+                "available": false,
+                "option1": "Copper Black",
+                "option2": "40",
+                "option3": null
+            },
+            {
+                "variant_id": 49736930296091,
+                "price": "600.00",
+                "available": false,
+                "option1": "Light Beige",
+                "option2": "30",
+                "option3": null
+            },
+            {
+                "variant_id": 49736930328859,
+                "price": "600.00",
+                "available": false,
+                "option1": "Light Beige",
+                "option2": "32",
+                "option3": null
+            },
+            {
+                "variant_id": 49736930361627,
+                "price": "600.00",
+                "available": false,
+                "option1": "Light Beige",
+                "option2": "34",
+                "option3": null
+            },
+            {
+                "variant_id": 49736930394395,
+                "price": "600.00",
+                "available": false,
+                "option1": "Light Beige",
+                "option2": "36",
+                "option3": null
+            },
+            {
+                "variant_id": 49736930427163,
+                "price": "600.00",
+                "available": false,
+                "option1": "Light Beige",
+                "option2": "38",
+                "option3": null
+            },
+            {
+                "variant_id": 49736930459931,
+                "price": "600.00",
+                "available": false,
+                "option1": "Light Beige",
+                "option2": "40",
+                "option3": null
+            }
+        ],
+        "images": [
+            "https://cdn.shopify.com/s/files/1/0887/0982/4795/files/CCxGN-26_d58b324b-3e16-418b-932b-c3a9be88bd8c.jpg?v=1733923544",
+            "https://cdn.shopify.com/s/files/1/0887/0982/4795/files/CCxGN-28_35ef4cbc-2214-4a93-a6ee-374f42cb4996.jpg?v=1768382630",
+            "https://cdn.shopify.com/s/files/1/0887/0982/4795/files/CCxGN-27_e281a832-91fe-443d-bfad-246e9b8799cb.jpg?v=1768382630",
+            "https://cdn.shopify.com/s/files/1/0887/0982/4795/files/CCxGN-29_0d6e7602-287b-408f-b7c4-615e1de45524.jpg?v=1768382630",
+            "https://cdn.shopify.com/s/files/1/0887/0982/4795/files/CCxGN-61_adde4417-6ef7-4265-8968-4d432c190229.jpg?v=1768382630",
+            "https://cdn.shopify.com/s/files/1/0887/0982/4795/files/CCxGN-63_5057835b-726d-43d3-ac0d-090a82ffaba5.jpg?v=1768382630",
+            "https://cdn.shopify.com/s/files/1/0887/0982/4795/files/CCxGN-62_dd4281c3-9726-47cd-8d5d-64409b1539b4.jpg?v=1768382630",
+            "https://cdn.shopify.com/s/files/1/0887/0982/4795/files/CCxGN-64_d68e7c12-aae4-404e-b31a-59d82d8045c6.jpg?v=1768382630",
+            "https://cdn.shopify.com/s/files/1/0887/0982/4795/files/CCxGN-53_f3ec7ebc-17e2-49b4-8da4-96212a060fa8.jpg?v=1768382630",
+            "https://cdn.shopify.com/s/files/1/0887/0982/4795/files/CCxGN-55_e92035d4-2a1c-41d2-b7a2-61a9327afd83.jpg?v=1768382630",
+            "https://cdn.shopify.com/s/files/1/0887/0982/4795/files/CCxGN-54_1609c66f-5873-4b30-8294-76824f693a6f.jpg?v=1768382630",
+            "https://cdn.shopify.com/s/files/1/0887/0982/4795/files/CCxGN-56_e0cb713f-406a-462c-9b9a-a870c0ead8e1.jpg?v=1768382630"
+        ]
+    },
+    {
+        "id": 9741942718747,
+        "name": "018 Denim",
+        "description": "<p><span>Discover the perfect blend of comfort and style with our oversized denim jeans. The mid-rise waist and relaxed fit offer ultimate comfort and a flattering silhouette. Crafted from high-quality denim, they’re a timeless investment that will never go out of style.</span></p>",
+        "vendor": "Navy",
+        "product_type": "Denim",
+        "created_at": "2024-11-03T16:49:42+02:00",
+        "handle": "018-oversized-jeans",
+        "variants": [
+            {
+                "variant_id": 49605372707099,
+                "price": "1050.00",
+                "available": false,
+                "option1": "Light Blue",
+                "option2": "30",
+                "option3": null
+            },
+            {
+                "variant_id": 49605372739867,
+                "price": "1050.00",
+                "available": false,
+                "option1": "Light Blue",
+                "option2": "32",
+                "option3": null
+            },
+            {
+                "variant_id": 49605372772635,
+                "price": "1050.00",
+                "available": false,
+                "option1": "Light Blue",
+                "option2": "34",
+                "option3": null
+            },
+            {
+                "variant_id": 49605372805403,
+                "price": "1050.00",
+                "available": false,
+                "option1": "Light Blue",
+                "option2": "36",
+                "option3": null
+            },
+            {
+                "variant_id": 49605373427995,
+                "price": "1050.00",
+                "available": false,
+                "option1": "Light Blue",
+                "option2": "38",
+                "option3": null
+            },
+            {
+                "variant_id": 49605373460763,
+                "price": "1050.00",
+                "available": false,
+                "option1": "Light Blue",
+                "option2": "40",
+                "option3": null
+            },
+            {
+                "variant_id": 49605372969243,
+                "price": "1050.00",
+                "available": false,
+                "option1": "Dirty Black",
+                "option2": "30",
+                "option3": null
+            },
+            {
+                "variant_id": 49605373002011,
+                "price": "1050.00",
+                "available": false,
+                "option1": "Dirty Black",
+                "option2": "32",
+                "option3": null
+            },
+            {
+                "variant_id": 49605373034779,
+                "price": "1050.00",
+                "available": false,
+                "option1": "Dirty Black",
+                "option2": "34",
+                "option3": null
+            },
+            {
+                "variant_id": 49605373067547,
+                "price": "1050.00",
+                "available": false,
+                "option1": "Dirty Black",
+                "option2": "36",
+                "option3": null
+            },
+            {
+                "variant_id": 49605373493531,
+                "price": "1050.00",
+                "available": false,
+                "option1": "Dirty Black",
+                "option2": "38",
+                "option3": null
+            },
+            {
+                "variant_id": 49605373526299,
+                "price": "1050.00",
+                "available": false,
+                "option1": "Dirty Black",
+                "option2": "40",
+                "option3": null
+            },
+            {
+                "variant_id": 49605373100315,
+                "price": "1050.00",
+                "available": false,
+                "option1": "Washed Black",
+                "option2": "30",
+                "option3": null
+            },
+            {
+                "variant_id": 49605373133083,
+                "price": "1050.00",
+                "available": false,
+                "option1": "Washed Black",
+                "option2": "32",
+                "option3": null
+            },
+            {
+                "variant_id": 49605373165851,
+                "price": "1050.00",
+                "available": false,
+                "option1": "Washed Black",
+                "option2": "34",
+                "option3": null
+            },
+            {
+                "variant_id": 49605373198619,
+                "price": "1050.00",
+                "available": false,
+                "option1": "Washed Black",
+                "option2": "36",
+                "option3": null
+            },
+            {
+                "variant_id": 49605373559067,
+                "price": "1050.00",
+                "available": false,
+                "option1": "Washed Black",
+                "option2": "38",
+                "option3": null
+            },
+            {
+                "variant_id": 49605373591835,
+                "price": "1050.00",
+                "available": false,
+                "option1": "Washed Black",
+                "option2": "40",
+                "option3": null
+            },
+            {
+                "variant_id": 49605372838171,
+                "price": "1050.00",
+                "available": false,
+                "option1": "Dark Blue",
+                "option2": "30",
+                "option3": null
+            },
+            {
+                "variant_id": 49605372870939,
+                "price": "1050.00",
+                "available": false,
+                "option1": "Dark Blue",
+                "option2": "32",
+                "option3": null
+            },
+            {
+                "variant_id": 49605372903707,
+                "price": "1050.00",
+                "available": false,
+                "option1": "Dark Blue",
+                "option2": "34",
+                "option3": null
+            },
+            {
+                "variant_id": 49605372936475,
+                "price": "1050.00",
+                "available": false,
+                "option1": "Dark Blue",
+                "option2": "36",
+                "option3": null
+            },
+            {
+                "variant_id": 49605373296923,
+                "price": "1050.00",
+                "available": false,
+                "option1": "Dark Blue",
+                "option2": "38",
+                "option3": null
+            },
+            {
+                "variant_id": 49605373329691,
+                "price": "1050.00",
+                "available": false,
+                "option1": "Dark Blue",
+                "option2": "40",
+                "option3": null
+            },
+            {
+                "variant_id": 49605372444955,
+                "price": "1050.00",
+                "available": false,
+                "option1": "Black",
+                "option2": "30",
+                "option3": null
+            },
+            {
+                "variant_id": 49605372477723,
+                "price": "1050.00",
+                "available": false,
+                "option1": "Black",
+                "option2": "32",
+                "option3": null
+            },
+            {
+                "variant_id": 49605372510491,
+                "price": "1050.00",
+                "available": false,
+                "option1": "Black",
+                "option2": "34",
+                "option3": null
+            },
+            {
+                "variant_id": 49605372543259,
+                "price": "1050.00",
+                "available": false,
+                "option1": "Black",
+                "option2": "36",
+                "option3": null
+            },
+            {
+                "variant_id": 49605373231387,
+                "price": "1050.00",
+                "available": false,
+                "option1": "Black",
+                "option2": "38",
+                "option3": null
+            },
+            {
+                "variant_id": 49605373264155,
+                "price": "1050.00",
+                "available": false,
+                "option1": "Black",
+                "option2": "40",
+                "option3": null
+            },
+            {
+                "variant_id": 49605372576027,
+                "price": "1050.00",
+                "available": false,
+                "option1": "Olive",
+                "option2": "30",
+                "option3": null
+            },
+            {
+                "variant_id": 49605372608795,
+                "price": "1050.00",
+                "available": false,
+                "option1": "Olive",
+                "option2": "32",
+                "option3": null
+            },
+            {
+                "variant_id": 49605372641563,
+                "price": "1050.00",
+                "available": false,
+                "option1": "Olive",
+                "option2": "34",
+                "option3": null
+            },
+            {
+                "variant_id": 49605372674331,
+                "price": "1050.00",
+                "available": false,
+                "option1": "Olive",
+                "option2": "36",
+                "option3": null
+            },
+            {
+                "variant_id": 49605373362459,
+                "price": "1050.00",
+                "available": false,
+                "option1": "Olive",
+                "option2": "38",
+                "option3": null
+            },
+            {
+                "variant_id": 49605373395227,
+                "price": "1050.00",
+                "available": false,
+                "option1": "Olive",
+                "option2": "40",
+                "option3": null
+            }
+        ],
+        "images": [
+            "https://cdn.shopify.com/s/files/1/0887/0982/4795/files/CCxGo-Native-446.jpg?v=1734613454",
+            "https://cdn.shopify.com/s/files/1/0887/0982/4795/files/CCxGo-Native-447.jpg?v=1768384398",
+            "https://cdn.shopify.com/s/files/1/0887/0982/4795/files/CCxGo-Native-448.jpg?v=1768384398",
+            "https://cdn.shopify.com/s/files/1/0887/0982/4795/files/CCxGo-Native-449.jpg?v=1768384398",
+            "https://cdn.shopify.com/s/files/1/0887/0982/4795/files/CCxGo-Native-197.jpg?v=1768384398",
+            "https://cdn.shopify.com/s/files/1/0887/0982/4795/files/CCxGo-Native-198.jpg?v=1768384398",
+            "https://cdn.shopify.com/s/files/1/0887/0982/4795/files/CCxGo-Native-199.jpg?v=1768384398",
+            "https://cdn.shopify.com/s/files/1/0887/0982/4795/files/CCxGo-Native-200.jpg?v=1768384398",
+            "https://cdn.shopify.com/s/files/1/0887/0982/4795/files/CCxGo-Native-506_a723d0a7-201e-4bc6-9ade-c12bc9bd639f.jpg?v=1768384398",
+            "https://cdn.shopify.com/s/files/1/0887/0982/4795/files/CCxGo-Native-507_4edb0d07-b6f3-4461-b41b-57f8eeca53ac.jpg?v=1768384398",
+            "https://cdn.shopify.com/s/files/1/0887/0982/4795/files/CCxGo-Native-508_f4b466c7-4f00-46c9-b083-924195927ac8.jpg?v=1768384398",
+            "https://cdn.shopify.com/s/files/1/0887/0982/4795/files/CCxGo-Native-509_d519d1dc-9845-4a03-9942-b25a700d8d0c.jpg?v=1768384398",
+            "https://cdn.shopify.com/s/files/1/0887/0982/4795/files/CCxGN-342.jpg?v=1768384398",
+            "https://cdn.shopify.com/s/files/1/0887/0982/4795/files/CCxGN-344.jpg?v=1768384398",
+            "https://cdn.shopify.com/s/files/1/0887/0982/4795/files/CCxGN-343.jpg?v=1768384398",
+            "https://cdn.shopify.com/s/files/1/0887/0982/4795/files/CCxGN-345.jpg?v=1768384398"
+        ]
+    },
+    {
+        "id": 9889102725403,
+        "name": "101 T-Shirt",
+        "description": "<p>Our 101 T-Shirt offers a soft, breathable cotton fabric perfect for everyday comfort. Designed as a unisex plain tee, it provides a versatile fit that suits all styles. Whether layered or worn alone, it’s a reliable wardrobe staple that supports your active lifestyle with ease and durability.</p>",
+        "vendor": "Glitch",
+        "product_type": "T-Shirts",
+        "created_at": "2025-05-27T15:44:32+03:00",
+        "handle": "101-t-shirt",
+        "variants": [
+            {
+                "variant_id": 50320043049243,
+                "price": "320.00",
+                "available": false,
+                "option1": "Black",
+                "option2": "S",
+                "option3": null
+            },
+            {
+                "variant_id": 50320043082011,
+                "price": "320.00",
+                "available": false,
+                "option1": "Black",
+                "option2": "M",
+                "option3": null
+            },
+            {
+                "variant_id": 50320043114779,
+                "price": "320.00",
+                "available": false,
+                "option1": "Black",
+                "option2": "L",
+                "option3": null
+            },
+            {
+                "variant_id": 50320043147547,
+                "price": "320.00",
+                "available": false,
+                "option1": "White",
+                "option2": "S",
+                "option3": null
+            },
+            {
+                "variant_id": 50320043180315,
+                "price": "320.00",
+                "available": false,
+                "option1": "White",
+                "option2": "M",
+                "option3": null
+            },
+            {
+                "variant_id": 50320043213083,
+                "price": "320.00",
+                "available": false,
+                "option1": "White",
+                "option2": "L",
+                "option3": null
+            },
+            {
+                "variant_id": 50320043344155,
+                "price": "320.00",
+                "available": false,
+                "option1": "Olive",
+                "option2": "S",
+                "option3": null
+            },
+            {
+                "variant_id": 50320043376923,
+                "price": "320.00",
+                "available": false,
+                "option1": "Olive",
+                "option2": "M",
+                "option3": null
+            },
+            {
+                "variant_id": 50320043409691,
+                "price": "320.00",
+                "available": false,
+                "option1": "Olive",
+                "option2": "L",
+                "option3": null
+            },
+            {
+                "variant_id": 50320043933979,
+                "price": "320.00",
+                "available": true,
+                "option1": "Turquoise",
+                "option2": "S",
+                "option3": null
+            },
+            {
+                "variant_id": 50320043966747,
+                "price": "320.00",
+                "available": false,
+                "option1": "Turquoise",
+                "option2": "M",
+                "option3": null
+            },
+            {
+                "variant_id": 50320043999515,
+                "price": "320.00",
+                "available": true,
+                "option1": "Turquoise",
+                "option2": "L",
+                "option3": null
+            },
+            {
+                "variant_id": 50320043442459,
+                "price": "320.00",
+                "available": true,
+                "option1": "Beige",
+                "option2": "S",
+                "option3": null
+            },
+            {
+                "variant_id": 50320043475227,
+                "price": "320.00",
+                "available": false,
+                "option1": "Beige",
+                "option2": "M",
+                "option3": null
+            },
+            {
+                "variant_id": 50320043507995,
+                "price": "320.00",
+                "available": false,
+                "option1": "Beige",
+                "option2": "L",
+                "option3": null
+            },
+            {
+                "variant_id": 50320043737371,
+                "price": "320.00",
+                "available": true,
+                "option1": "Baby Blue",
+                "option2": "S",
+                "option3": null
+            },
+            {
+                "variant_id": 50320043770139,
+                "price": "320.00",
+                "available": false,
+                "option1": "Baby Blue",
+                "option2": "M",
+                "option3": null
+            },
+            {
+                "variant_id": 50320043802907,
+                "price": "320.00",
+                "available": false,
+                "option1": "Baby Blue",
+                "option2": "L",
+                "option3": null
+            },
+            {
+                "variant_id": 50320043540763,
+                "price": "320.00",
+                "available": false,
+                "option1": "Brown",
+                "option2": "S",
+                "option3": null
+            },
+            {
+                "variant_id": 50320043573531,
+                "price": "320.00",
+                "available": false,
+                "option1": "Brown",
+                "option2": "M",
+                "option3": null
+            },
+            {
+                "variant_id": 50320043606299,
+                "price": "320.00",
+                "available": false,
+                "option1": "Brown",
+                "option2": "L",
+                "option3": null
+            },
+            {
+                "variant_id": 50320043245851,
+                "price": "320.00",
+                "available": false,
+                "option1": "Grey",
+                "option2": "S",
+                "option3": null
+            },
+            {
+                "variant_id": 50320043278619,
+                "price": "320.00",
+                "available": false,
+                "option1": "Grey",
+                "option2": "M",
+                "option3": null
+            },
+            {
+                "variant_id": 50320043311387,
+                "price": "320.00",
+                "available": false,
+                "option1": "Grey",
+                "option2": "L",
+                "option3": null
+            },
+            {
+                "variant_id": 50320043639067,
+                "price": "320.00",
+                "available": false,
+                "option1": "Pink",
+                "option2": "S",
+                "option3": null
+            },
+            {
+                "variant_id": 50320043671835,
+                "price": "320.00",
+                "available": false,
+                "option1": "Pink",
+                "option2": "M",
+                "option3": null
+            },
+            {
+                "variant_id": 50320043704603,
+                "price": "320.00",
+                "available": false,
+                "option1": "Pink",
+                "option2": "L",
+                "option3": null
+            },
+            {
+                "variant_id": 50320043835675,
+                "price": "320.00",
+                "available": false,
+                "option1": "Lavender",
+                "option2": "S",
+                "option3": null
+            },
+            {
+                "variant_id": 50320043868443,
+                "price": "320.00",
+                "available": false,
+                "option1": "Lavender",
+                "option2": "M",
+                "option3": null
+            },
+            {
+                "variant_id": 50320043901211,
+                "price": "320.00",
+                "available": false,
+                "option1": "Lavender",
+                "option2": "L",
+                "option3": null
+            }
+        ],
+        "images": [
+            "https://cdn.shopify.com/s/files/1/0887/0982/4795/files/273A9923.jpg?v=1749248797",
+            "https://cdn.shopify.com/s/files/1/0887/0982/4795/files/273A9925.jpg?v=1749248797",
+            "https://cdn.shopify.com/s/files/1/0887/0982/4795/files/273A9927.jpg?v=1749248797",
+            "https://cdn.shopify.com/s/files/1/0887/0982/4795/files/273A0055.jpg?v=1749248797",
+            "https://cdn.shopify.com/s/files/1/0887/0982/4795/files/273A0057.jpg?v=1749248797",
+            "https://cdn.shopify.com/s/files/1/0887/0982/4795/files/273A0059.jpg?v=1749248797",
+            "https://cdn.shopify.com/s/files/1/0887/0982/4795/files/273A9389.jpg?v=1749248797",
+            "https://cdn.shopify.com/s/files/1/0887/0982/4795/files/273A9390.jpg?v=1749248797",
+            "https://cdn.shopify.com/s/files/1/0887/0982/4795/files/273A9394.jpg?v=1749248797",
+            "https://cdn.shopify.com/s/files/1/0887/0982/4795/files/273A9704.jpg?v=1749248797",
+            "https://cdn.shopify.com/s/files/1/0887/0982/4795/files/273A9706.jpg?v=1749248797",
+            "https://cdn.shopify.com/s/files/1/0887/0982/4795/files/273A9708.jpg?v=1749248797",
+            "https://cdn.shopify.com/s/files/1/0887/0982/4795/files/273A9550_5caa4767-c449-40a5-880e-757030f85835.jpg?v=1749293887",
+            "https://cdn.shopify.com/s/files/1/0887/0982/4795/files/273A9551.jpg?v=1749293887",
+            "https://cdn.shopify.com/s/files/1/0887/0982/4795/files/273A9552_1b8b4ad9-28fa-4e8c-a574-925ca39697ce.jpg?v=1749293887",
+            "https://cdn.shopify.com/s/files/1/0887/0982/4795/files/273A0212.jpg?v=1749293887",
+            "https://cdn.shopify.com/s/files/1/0887/0982/4795/files/273A0213.jpg?v=1749293887",
+            "https://cdn.shopify.com/s/files/1/0887/0982/4795/files/273A0214.jpg?v=1749293887",
+            "https://cdn.shopify.com/s/files/1/0887/0982/4795/files/273A9582.jpg?v=1749293887",
+            "https://cdn.shopify.com/s/files/1/0887/0982/4795/files/273A9583.jpg?v=1749293887",
+            "https://cdn.shopify.com/s/files/1/0887/0982/4795/files/273A9585.jpg?v=1749293887",
+            "https://cdn.shopify.com/s/files/1/0887/0982/4795/files/273A9947.jpg?v=1749293887",
+            "https://cdn.shopify.com/s/files/1/0887/0982/4795/files/273A9949.jpg?v=1749293887",
+            "https://cdn.shopify.com/s/files/1/0887/0982/4795/files/273A9951.jpg?v=1749293887",
+            "https://cdn.shopify.com/s/files/1/0887/0982/4795/files/273A9326.jpg?v=1749293887",
+            "https://cdn.shopify.com/s/files/1/0887/0982/4795/files/273A9917.jpg?v=1749293887",
+            "https://cdn.shopify.com/s/files/1/0887/0982/4795/files/273A9919.jpg?v=1749293887",
+            "https://cdn.shopify.com/s/files/1/0887/0982/4795/files/273A9921.jpg?v=1749293887",
+            "https://cdn.shopify.com/s/files/1/0887/0982/4795/files/273A9327.jpg?v=1749293887",
+            "https://cdn.shopify.com/s/files/1/0887/0982/4795/files/273A9329.jpg?v=1749293887",
+            "https://cdn.shopify.com/s/files/1/0887/0982/4795/files/273A0020.jpg?v=1749293887",
+            "https://cdn.shopify.com/s/files/1/0887/0982/4795/files/273A0021.jpg?v=1749293887",
+            "https://cdn.shopify.com/s/files/1/0887/0982/4795/files/273A0022.jpg?v=1749293887",
+            "https://cdn.shopify.com/s/files/1/0887/0982/4795/files/273A0158.jpg?v=1749293887",
+            "https://cdn.shopify.com/s/files/1/0887/0982/4795/files/273A0160.jpg?v=1749293887",
+            "https://cdn.shopify.com/s/files/1/0887/0982/4795/files/273A0162.jpg?v=1749293887",
+            "https://cdn.shopify.com/s/files/1/0887/0982/4795/files/273A9740.jpg?v=1749293887",
+            "https://cdn.shopify.com/s/files/1/0887/0982/4795/files/273A9742.jpg?v=1749293887",
+            "https://cdn.shopify.com/s/files/1/0887/0982/4795/files/273A9744.jpg?v=1749293887",
+            "https://cdn.shopify.com/s/files/1/0887/0982/4795/files/273A9892.jpg?v=1749293887",
+            "https://cdn.shopify.com/s/files/1/0887/0982/4795/files/273A9894.jpg?v=1749293887",
+            "https://cdn.shopify.com/s/files/1/0887/0982/4795/files/273A9896.jpg?v=1749293887",
+            "https://cdn.shopify.com/s/files/1/0887/0982/4795/files/273A0132.jpg?v=1749293887",
+            "https://cdn.shopify.com/s/files/1/0887/0982/4795/files/273A0133.jpg?v=1749293887",
+            "https://cdn.shopify.com/s/files/1/0887/0982/4795/files/273A0134.jpg?v=1749293887",
+            "https://cdn.shopify.com/s/files/1/0887/0982/4795/files/273A9874.jpg?v=1749293887",
+            "https://cdn.shopify.com/s/files/1/0887/0982/4795/files/273A9875.jpg?v=1749293887",
+            "https://cdn.shopify.com/s/files/1/0887/0982/4795/files/273A9876.jpg?v=1749293887",
+            "https://cdn.shopify.com/s/files/1/0887/0982/4795/files/273A0152.jpg?v=1749293887",
+            "https://cdn.shopify.com/s/files/1/0887/0982/4795/files/273A0153.jpg?v=1749293887",
+            "https://cdn.shopify.com/s/files/1/0887/0982/4795/files/273A0154.jpg?v=1749293887"
+        ]
+    },
+    {
+        "id": 9884243296539,
+        "name": "203 Knitted T-Shirt",
+        "description": null,
+        "vendor": "Navy",
+        "product_type": "T-Shirts",
+        "created_at": "2025-05-18T13:45:33+03:00",
+        "handle": "203-knitted-tshirts",
+        "variants": [
+            {
+                "variant_id": 50292121469211,
+                "price": "300.00",
+                "available": false,
+                "option1": "Beige",
+                "option2": "S",
+                "option3": null
+            },
+            {
+                "variant_id": 50292121501979,
+                "price": "300.00",
+                "available": false,
+                "option1": "Beige",
+                "option2": "M",
+                "option3": null
+            },
+            {
+                "variant_id": 50292121534747,
+                "price": "300.00",
+                "available": false,
+                "option1": "Beige",
+                "option2": "L",
+                "option3": null
+            },
+            {
+                "variant_id": 50292121567515,
+                "price": "300.00",
+                "available": false,
+                "option1": "Beige",
+                "option2": "XL",
+                "option3": null
+            },
+            {
+                "variant_id": 50292121731355,
+                "price": "300.00",
+                "available": false,
+                "option1": "Grey",
+                "option2": "S",
+                "option3": null
+            },
+            {
+                "variant_id": 50292121764123,
+                "price": "300.00",
+                "available": false,
+                "option1": "Grey",
+                "option2": "M",
+                "option3": null
+            },
+            {
+                "variant_id": 50292121796891,
+                "price": "300.00",
+                "available": false,
+                "option1": "Grey",
+                "option2": "L",
+                "option3": null
+            },
+            {
+                "variant_id": 50292121829659,
+                "price": "300.00",
+                "available": false,
+                "option1": "Grey",
+                "option2": "XL",
+                "option3": null
+            },
+            {
+                "variant_id": 50292121338139,
+                "price": "300.00",
+                "available": false,
+                "option1": "Black",
+                "option2": "S",
+                "option3": null
+            },
+            {
+                "variant_id": 50292121370907,
+                "price": "300.00",
+                "available": false,
+                "option1": "Black",
+                "option2": "M",
+                "option3": null
+            },
+            {
+                "variant_id": 50292121403675,
+                "price": "300.00",
+                "available": false,
+                "option1": "Black",
+                "option2": "L",
+                "option3": null
+            },
+            {
+                "variant_id": 50292121436443,
+                "price": "300.00",
+                "available": false,
+                "option1": "Black",
+                "option2": "XL",
+                "option3": null
+            },
+            {
+                "variant_id": 50292121600283,
+                "price": "300.00",
+                "available": false,
+                "option1": "White",
+                "option2": "S",
+                "option3": null
+            },
+            {
+                "variant_id": 50292121633051,
+                "price": "300.00",
+                "available": false,
+                "option1": "White",
+                "option2": "M",
+                "option3": null
+            },
+            {
+                "variant_id": 50292121665819,
+                "price": "300.00",
+                "available": false,
+                "option1": "White",
+                "option2": "L",
+                "option3": null
+            },
+            {
+                "variant_id": 50292121698587,
+                "price": "300.00",
+                "available": false,
+                "option1": "White",
+                "option2": "XL",
+                "option3": null
+            }
+        ],
+        "images": [
+            "https://cdn.shopify.com/s/files/1/0887/0982/4795/files/WhatsAppImage2025-05-26at2.31.53PM.jpg?v=1748259176",
+            "https://cdn.shopify.com/s/files/1/0887/0982/4795/files/WhatsAppImage2025-05-26at2.31.53PM_1.jpg?v=1748259176",
+            "https://cdn.shopify.com/s/files/1/0887/0982/4795/files/273A0011.jpg?v=1749241380",
+            "https://cdn.shopify.com/s/files/1/0887/0982/4795/files/273A0012.jpg?v=1749241380",
+            "https://cdn.shopify.com/s/files/1/0887/0982/4795/files/273A0013.jpg?v=1749241379"
+        ]
+    },
+    {
+        "id": 9756346482971,
+        "name": "24/7 Sweatpants",
+        "description": "<p><span>Indulge in pure comfort with our oversized cotton sweatpants. Crafted from the softest, most luxurious cotton, these pants are designed to feel like a hug. The relaxed fit and ribbed cuffs offer a stylish.</span></p>",
+        "vendor": "Zedzee",
+        "product_type": "Pants",
+        "created_at": "2024-11-19T15:21:28+02:00",
+        "handle": "24-7-pants",
+        "variants": [
+            {
+                "variant_id": 49659607187739,
+                "price": "700.00",
+                "available": false,
+                "option1": "Black",
+                "option2": "S",
+                "option3": null
+            },
+            {
+                "variant_id": 49659607220507,
+                "price": "700.00",
+                "available": false,
+                "option1": "Black",
+                "option2": "M",
+                "option3": null
+            },
+            {
+                "variant_id": 49659607253275,
+                "price": "700.00",
+                "available": false,
+                "option1": "Black",
+                "option2": "L",
+                "option3": null
+            },
+            {
+                "variant_id": 49659607482651,
+                "price": "700.00",
+                "available": false,
+                "option1": "Blue",
+                "option2": "S",
+                "option3": null
+            },
+            {
+                "variant_id": 49659607515419,
+                "price": "700.00",
+                "available": false,
+                "option1": "Blue",
+                "option2": "M",
+                "option3": null
+            },
+            {
+                "variant_id": 49659607548187,
+                "price": "700.00",
+                "available": false,
+                "option1": "Blue",
+                "option2": "L",
+                "option3": null
+            },
+            {
+                "variant_id": 49659607384347,
+                "price": "700.00",
+                "available": false,
+                "option1": "Pink",
+                "option2": "S",
+                "option3": null
+            },
+            {
+                "variant_id": 49659607417115,
+                "price": "700.00",
+                "available": false,
+                "option1": "Pink",
+                "option2": "M",
+                "option3": null
+            },
+            {
+                "variant_id": 49659607449883,
+                "price": "700.00",
+                "available": false,
+                "option1": "Pink",
+                "option2": "L",
+                "option3": null
+            },
+            {
+                "variant_id": 49659607286043,
+                "price": "700.00",
+                "available": false,
+                "option1": "Grey",
+                "option2": "S",
+                "option3": null
+            },
+            {
+                "variant_id": 49659607318811,
+                "price": "700.00",
+                "available": false,
+                "option1": "Grey",
+                "option2": "M",
+                "option3": null
+            },
+            {
+                "variant_id": 49659607351579,
+                "price": "700.00",
+                "available": false,
+                "option1": "Grey",
+                "option2": "L",
+                "option3": null
+            },
+            {
+                "variant_id": 50193237770523,
+                "price": "700.00",
+                "available": false,
+                "option1": "Dark Grey",
+                "option2": "S",
+                "option3": null
+            },
+            {
+                "variant_id": 50193237803291,
+                "price": "700.00",
+                "available": false,
+                "option1": "Dark Grey",
+                "option2": "M",
+                "option3": null
+            },
+            {
+                "variant_id": 50193237836059,
+                "price": "700.00",
+                "available": false,
+                "option1": "Dark Grey",
+                "option2": "L",
+                "option3": null
+            }
+        ],
+        "images": [
+            "https://cdn.shopify.com/s/files/1/0887/0982/4795/files/CCxEdited-125.jpg?v=1763561079",
+            "https://cdn.shopify.com/s/files/1/0887/0982/4795/files/CCxEdited-128.jpg?v=1763561079",
+            "https://cdn.shopify.com/s/files/1/0887/0982/4795/files/CCxEdited-127.jpg?v=1763561079",
+            "https://cdn.shopify.com/s/files/1/0887/0982/4795/files/CCxEdited-126.jpg?v=1763561079",
+            "https://cdn.shopify.com/s/files/1/0887/0982/4795/files/CCxEdited-89_ba9d1469-96e5-498a-93d6-4f126116dde8.jpg?v=1763561079",
+            "https://cdn.shopify.com/s/files/1/0887/0982/4795/files/CCxEdited-92_248fdf7e-fbeb-4531-84c7-4367a1449563.jpg?v=1763561079",
+            "https://cdn.shopify.com/s/files/1/0887/0982/4795/files/CCxEdited-91_e728dd67-652c-4344-a083-1822e2393a19.jpg?v=1763561079",
+            "https://cdn.shopify.com/s/files/1/0887/0982/4795/files/CCxEdited-90_fb154e5c-2cc5-43f4-a82a-be62afcbf92a.jpg?v=1763561079",
+            "https://cdn.shopify.com/s/files/1/0887/0982/4795/files/CCxEdited-93_ae99547e-1300-444f-88fc-ba78dc8cef94.jpg?v=1763561079",
+            "https://cdn.shopify.com/s/files/1/0887/0982/4795/files/CCxEdited-96_10b3bbf9-995d-4b63-a0cd-79af15b22f0a.jpg?v=1763561079",
+            "https://cdn.shopify.com/s/files/1/0887/0982/4795/files/CCxEdited-95_3d23b1f3-8d71-4b06-b422-c04ec380fa9b.jpg?v=1763561079",
+            "https://cdn.shopify.com/s/files/1/0887/0982/4795/files/CCxEdited-94_ba114b0b-eb9c-4d78-a32b-5c710acbdd12.jpg?v=1763561079",
+            "https://cdn.shopify.com/s/files/1/0887/0982/4795/files/5Y9A0899-Edit.jpg?v=1740653145",
+            "https://cdn.shopify.com/s/files/1/0887/0982/4795/files/5Y9A0900-Edit.jpg?v=1740653145"
+        ]
+    },
+    {
+        "id": 9741943079195,
+        "name": "2501 Denim",
+        "description": "<p><span>Transform your everyday look with these men’s casual denim jeans. Designed with a regular fit and mid-rise waist, they offer all-day comfort and a versatile style that pairs well with any casual outfit. While the durable denim ensures lasting quality.</span></p>",
+        "vendor": "Kntd",
+        "product_type": "Denim",
+        "created_at": "2024-11-03T16:49:52+02:00",
+        "handle": "jeans-pants-2501",
+        "variants": [
+            {
+                "variant_id": 49605377360155,
+                "price": "840.00",
+                "available": false,
+                "option1": "Blue",
+                "option2": "29",
+                "option3": null
+            },
+            {
+                "variant_id": 49605377392923,
+                "price": "840.00",
+                "available": false,
+                "option1": "Blue",
+                "option2": "30",
+                "option3": null
+            },
+            {
+                "variant_id": 49605377425691,
+                "price": "840.00",
+                "available": false,
+                "option1": "Blue",
+                "option2": "31",
+                "option3": null
+            },
+            {
+                "variant_id": 49605377458459,
+                "price": "840.00",
+                "available": false,
+                "option1": "Blue",
+                "option2": "32",
+                "option3": null
+            },
+            {
+                "variant_id": 49605377491227,
+                "price": "840.00",
+                "available": false,
+                "option1": "Blue",
+                "option2": "33",
+                "option3": null
+            },
+            {
+                "variant_id": 49605377523995,
+                "price": "840.00",
+                "available": false,
+                "option1": "Blue",
+                "option2": "34",
+                "option3": null
+            },
+            {
+                "variant_id": 49605377556763,
+                "price": "840.00",
+                "available": false,
+                "option1": "Blue",
+                "option2": "36",
+                "option3": null
+            },
+            {
+                "variant_id": 49605377589531,
+                "price": "840.00",
+                "available": false,
+                "option1": "Beige",
+                "option2": "29",
+                "option3": null
+            },
+            {
+                "variant_id": 49605377622299,
+                "price": "840.00",
+                "available": false,
+                "option1": "Beige",
+                "option2": "30",
+                "option3": null
+            },
+            {
+                "variant_id": 49605377655067,
+                "price": "840.00",
+                "available": false,
+                "option1": "Beige",
+                "option2": "31",
+                "option3": null
+            },
+            {
+                "variant_id": 49605377687835,
+                "price": "840.00",
+                "available": false,
+                "option1": "Beige",
+                "option2": "32",
+                "option3": null
+            },
+            {
+                "variant_id": 49605377720603,
+                "price": "840.00",
+                "available": false,
+                "option1": "Beige",
+                "option2": "33",
+                "option3": null
+            },
+            {
+                "variant_id": 49605377753371,
+                "price": "840.00",
+                "available": false,
+                "option1": "Beige",
+                "option2": "34",
+                "option3": null
+            },
+            {
+                "variant_id": 49605377786139,
+                "price": "840.00",
+                "available": false,
+                "option1": "Beige",
+                "option2": "36",
+                "option3": null
+            },
+            {
+                "variant_id": 50169885360411,
+                "price": "840.00",
+                "available": false,
+                "option1": "Black",
+                "option2": "29",
+                "option3": null
+            },
+            {
+                "variant_id": 50169885393179,
+                "price": "840.00",
+                "available": false,
+                "option1": "Black",
+                "option2": "30",
+                "option3": null
+            },
+            {
+                "variant_id": 50169885425947,
+                "price": "840.00",
+                "available": false,
+                "option1": "Black",
+                "option2": "31",
+                "option3": null
+            },
+            {
+                "variant_id": 50169885458715,
+                "price": "840.00",
+                "available": false,
+                "option1": "Black",
+                "option2": "32",
+                "option3": null
+            },
+            {
+                "variant_id": 50169885491483,
+                "price": "840.00",
+                "available": false,
+                "option1": "Black",
+                "option2": "33",
+                "option3": null
+            },
+            {
+                "variant_id": 50169885524251,
+                "price": "840.00",
+                "available": false,
+                "option1": "Black",
+                "option2": "34",
+                "option3": null
+            },
+            {
+                "variant_id": 50169885557019,
+                "price": "840.00",
+                "available": false,
+                "option1": "Black",
+                "option2": "36",
+                "option3": null
+            }
+        ],
+        "images": [
+            "https://cdn.shopify.com/s/files/1/0887/0982/4795/files/CCxGo-Native-333.jpg?v=1730720630",
+            "https://cdn.shopify.com/s/files/1/0887/0982/4795/files/CCxGo-Native-336.jpg?v=1730720630",
+            "https://cdn.shopify.com/s/files/1/0887/0982/4795/files/CCxGo-Native-334.jpg?v=1730720630",
+            "https://cdn.shopify.com/s/files/1/0887/0982/4795/files/CCxGo-Native-335.jpg?v=1730720630",
+            "https://cdn.shopify.com/s/files/1/0887/0982/4795/files/CCxGo-Native-29.jpg?v=1730720653",
+            "https://cdn.shopify.com/s/files/1/0887/0982/4795/files/CCxGo-Native-32.jpg?v=1730720653",
+            "https://cdn.shopify.com/s/files/1/0887/0982/4795/files/CCxGo-Native-31.jpg?v=1730720653",
+            "https://cdn.shopify.com/s/files/1/0887/0982/4795/files/CCxGo-Native-30.jpg?v=1730720653"
+        ]
+    },
+    {
+        "id": 9920609845531,
+        "name": "2566 Women's Denim",
+        "description": "<p>Meet your new denim obsession—the 2566 Women's Denim is here to redefine your everyday style! Crafted for the modern woman who refuses to compromise on comfort or confidence, these jeans hug you in all the right places while keeping you feeling fabulous all day long. With a timeless cut that works for literally everything in your closet, they're the reliable friend who's always ready for an adventure. From brunch to night out, these denims are your go-to companion for looking effortlessly chic. Because great style should never feel like a chore!</p>",
+        "vendor": "Kntd",
+        "product_type": "Denim",
+        "created_at": "2025-07-06T14:26:27+03:00",
+        "handle": "2566-w-denim",
+        "variants": [
+            {
+                "variant_id": 50453323383067,
+                "price": "840.00",
+                "available": true,
+                "option1": "Black",
+                "option2": "30",
+                "option3": null
+            },
+            {
+                "variant_id": 50453323415835,
+                "price": "840.00",
+                "available": true,
+                "option1": "Black",
+                "option2": "32",
+                "option3": null
+            },
+            {
+                "variant_id": 50453323448603,
+                "price": "840.00",
+                "available": false,
+                "option1": "Black",
+                "option2": "34",
+                "option3": null
+            },
+            {
+                "variant_id": 50453323481371,
+                "price": "840.00",
+                "available": true,
+                "option1": "Black",
+                "option2": "36",
+                "option3": null
+            },
+            {
+                "variant_id": 50453323514139,
+                "price": "840.00",
+                "available": false,
+                "option1": "Black",
+                "option2": "38",
+                "option3": null
+            },
+            {
+                "variant_id": 50453323219227,
+                "price": "840.00",
+                "available": true,
+                "option1": "Blue",
+                "option2": "30",
+                "option3": null
+            },
+            {
+                "variant_id": 50453323251995,
+                "price": "840.00",
+                "available": true,
+                "option1": "Blue",
+                "option2": "32",
+                "option3": null
+            },
+            {
+                "variant_id": 50453323284763,
+                "price": "840.00",
+                "available": true,
+                "option1": "Blue",
+                "option2": "34",
+                "option3": null
+            },
+            {
+                "variant_id": 50453323317531,
+                "price": "840.00",
+                "available": true,
+                "option1": "Blue",
+                "option2": "36",
+                "option3": null
+            },
+            {
+                "variant_id": 50453323350299,
+                "price": "840.00",
+                "available": true,
+                "option1": "Blue",
+                "option2": "38",
+                "option3": null
+            }
+        ],
+        "images": [
+            "https://cdn.shopify.com/s/files/1/0887/0982/4795/files/016A0622.jpg?v=1752143402",
+            "https://cdn.shopify.com/s/files/1/0887/0982/4795/files/016A0623.jpg?v=1752143402",
+            "https://cdn.shopify.com/s/files/1/0887/0982/4795/files/016A0624.jpg?v=1752143402",
+            "https://cdn.shopify.com/s/files/1/0887/0982/4795/files/016A0389.jpg?v=1752143402",
+            "https://cdn.shopify.com/s/files/1/0887/0982/4795/files/016A0392.jpg?v=1752143402"
+        ]
+    },
+    {
+        "id": 10087451230491,
+        "name": "2617 Pullover",
+        "description": "<p>Discover the 2617 Sweater—effortless style in its purest form. This streamlined piece slips on and instantly elevates your look, making it the ultimate no-fuss essential. Perfect for layering or wearing solo, it works with virtually everything in your closet. Quality construction ensures it'll stay soft and comfortable through endless rotations. Grab it, pull it on, and feel the difference a well-made pullover makes. Classic comfort, modern edge.</p>",
+        "vendor": "Kntd",
+        "product_type": "Sweaters",
+        "created_at": "2025-12-10T14:14:37+02:00",
+        "handle": "2617-pullover",
+        "variants": [
+            {
+                "variant_id": 51467008737563,
+                "price": "552.63",
+                "available": true,
+                "option1": "Black",
+                "option2": "S",
+                "option3": null
+            },
+            {
+                "variant_id": 51467008770331,
+                "price": "552.63",
+                "available": true,
+                "option1": "Black",
+                "option2": "M",
+                "option3": null
+            },
+            {
+                "variant_id": 51467008803099,
+                "price": "552.63",
+                "available": false,
+                "option1": "Black",
+                "option2": "L",
+                "option3": null
+            },
+            {
+                "variant_id": 51467008835867,
+                "price": "552.63",
+                "available": false,
+                "option1": "Black",
+                "option2": "XL",
+                "option3": null
+            },
+            {
+                "variant_id": 51467008868635,
+                "price": "552.63",
+                "available": true,
+                "option1": "Grey",
+                "option2": "S",
+                "option3": null
+            },
+            {
+                "variant_id": 51467008901403,
+                "price": "552.63",
+                "available": true,
+                "option1": "Grey",
+                "option2": "M",
+                "option3": null
+            },
+            {
+                "variant_id": 51467008934171,
+                "price": "552.63",
+                "available": true,
+                "option1": "Grey",
+                "option2": "L",
+                "option3": null
+            },
+            {
+                "variant_id": 51467008966939,
+                "price": "552.63",
+                "available": false,
+                "option1": "Grey",
+                "option2": "XL",
+                "option3": null
+            }
+        ],
+        "images": [
+            "https://cdn.shopify.com/s/files/1/0887/0982/4795/files/016A9098.jpg?v=1765808618",
+            "https://cdn.shopify.com/s/files/1/0887/0982/4795/files/016A9099.jpg?v=1765808618",
+            "https://cdn.shopify.com/s/files/1/0887/0982/4795/files/016A9100.jpg?v=1765808618",
+            "https://cdn.shopify.com/s/files/1/0887/0982/4795/files/016A8921_ce4a24ca-e23e-4732-bcd7-569bd1c15070.jpg?v=1765808618",
+            "https://cdn.shopify.com/s/files/1/0887/0982/4795/files/016A8922.jpg?v=1765808618",
+            "https://cdn.shopify.com/s/files/1/0887/0982/4795/files/016A8923_25583872-373b-4623-94c7-e72516292d17.jpg?v=1765808618",
+            "https://cdn.shopify.com/s/files/1/0887/0982/4795/files/016A8926.jpg?v=1765808618",
+            "https://cdn.shopify.com/s/files/1/0887/0982/4795/files/016A8927_62b9e7f0-d3c3-4916-ba59-9d2e7ed3af24.jpg?v=1765808618",
+            "https://cdn.shopify.com/s/files/1/0887/0982/4795/files/016A8928_c2d12747-48dd-4c56-a28a-2819937eb9a7.jpg?v=1765808618",
+            "https://cdn.shopify.com/s/files/1/0887/0982/4795/files/016A8824_5c412856-0e74-4714-bad0-09cff0509bb3.jpg?v=1765808618",
+            "https://cdn.shopify.com/s/files/1/0887/0982/4795/files/016A8825.jpg?v=1765808618",
+            "https://cdn.shopify.com/s/files/1/0887/0982/4795/files/016A8826.jpg?v=1765808618"
+        ]
+    },
+    {
+        "id": 10086835781915,
+        "name": "2619 Sweatshirt",
+        "description": "<p>Say hello to the 2619 Sweatshirt—a numbered essential that's built to last. This straightforward piece delivers comfort without the fuss, making it perfect for anyone who appreciates quality basics. Soft fabric and a relaxed fit mean you'll reach for it constantly, from lazy weekends to casual weekdays. The durable construction holds up through countless wears, staying soft and comfortable every single time. Simple, effective, and totally reliable.</p>",
+        "vendor": "Kntd",
+        "product_type": "Sweatshirts",
+        "created_at": "2025-12-10T13:34:49+02:00",
+        "handle": "2619-sweatshirt",
+        "variants": [
+            {
+                "variant_id": 51466257367323,
+                "price": "552.63",
+                "available": true,
+                "option1": "White",
+                "option2": "S",
+                "option3": null
+            },
+            {
+                "variant_id": 51466257400091,
+                "price": "552.63",
+                "available": true,
+                "option1": "White",
+                "option2": "M",
+                "option3": null
+            },
+            {
+                "variant_id": 51466257432859,
+                "price": "552.63",
+                "available": false,
+                "option1": "White",
+                "option2": "L",
+                "option3": null
+            },
+            {
+                "variant_id": 51466257465627,
+                "price": "552.63",
+                "available": false,
+                "option1": "White",
+                "option2": "XL",
+                "option3": null
+            },
+            {
+                "variant_id": 51466257236251,
+                "price": "552.63",
+                "available": true,
+                "option1": "Black",
+                "option2": "S",
+                "option3": null
+            },
+            {
+                "variant_id": 51466257269019,
+                "price": "552.63",
+                "available": true,
+                "option1": "Black",
+                "option2": "M",
+                "option3": null
+            },
+            {
+                "variant_id": 51466257301787,
+                "price": "552.63",
+                "available": false,
+                "option1": "Black",
+                "option2": "L",
+                "option3": null
+            },
+            {
+                "variant_id": 51466257334555,
+                "price": "552.63",
+                "available": true,
+                "option1": "Black",
+                "option2": "XL",
+                "option3": null
+            },
+            {
+                "variant_id": 51466257105179,
+                "price": "552.63",
+                "available": true,
+                "option1": "Beige",
+                "option2": "S",
+                "option3": null
+            },
+            {
+                "variant_id": 51466257137947,
+                "price": "552.63",
+                "available": true,
+                "option1": "Beige",
+                "option2": "M",
+                "option3": null
+            },
+            {
+                "variant_id": 51466257170715,
+                "price": "552.63",
+                "available": false,
+                "option1": "Beige",
+                "option2": "L",
+                "option3": null
+            },
+            {
+                "variant_id": 51466257203483,
+                "price": "552.63",
+                "available": true,
+                "option1": "Beige",
+                "option2": "XL",
+                "option3": null
+            }
+        ],
+        "images": [
+            "https://cdn.shopify.com/s/files/1/0887/0982/4795/files/016A8610_ea2d8797-129d-4a44-b0cf-801c74949d63.jpg?v=1765387771",
+            "https://cdn.shopify.com/s/files/1/0887/0982/4795/files/016A8612.jpg?v=1765387807",
+            "https://cdn.shopify.com/s/files/1/0887/0982/4795/files/016A8614_ca4283c8-6080-4fc8-8c6b-9e643fb90fd0.jpg?v=1765387912",
+            "https://cdn.shopify.com/s/files/1/0887/0982/4795/files/016A9235.jpg?v=1765732314",
+            "https://cdn.shopify.com/s/files/1/0887/0982/4795/files/016A9237.jpg?v=1765732314",
+            "https://cdn.shopify.com/s/files/1/0887/0982/4795/files/016A9234.jpg?v=1765732314",
+            "https://cdn.shopify.com/s/files/1/0887/0982/4795/files/016A8735_6124a04f-3a67-4604-b03f-270bf4d0c838.jpg?v=1765732314",
+            "https://cdn.shopify.com/s/files/1/0887/0982/4795/files/016A8737_ac1989b0-8a8c-4d92-a8e4-156cdb6a11f7.jpg?v=1765732314",
+            "https://cdn.shopify.com/s/files/1/0887/0982/4795/files/016A8739.jpg?v=1765732314",
+            "https://cdn.shopify.com/s/files/1/0887/0982/4795/files/016A9258.jpg?v=1765732314",
+            "https://cdn.shopify.com/s/files/1/0887/0982/4795/files/016A9260.jpg?v=1765732314",
+            "https://cdn.shopify.com/s/files/1/0887/0982/4795/files/016A9262.jpg?v=1765732314",
+            "https://cdn.shopify.com/s/files/1/0887/0982/4795/files/016A8588_10d19427-5056-4d68-a748-2c36d66ec73c.jpg?v=1765732314",
+            "https://cdn.shopify.com/s/files/1/0887/0982/4795/files/016A8591_aabe909b-f835-4778-9eb4-cddab99a34ad.jpg?v=1765732314",
+            "https://cdn.shopify.com/s/files/1/0887/0982/4795/files/016A8593_bf790dc2-5af0-400c-840a-9ba04aab8006.jpg?v=1765732314",
+            "https://cdn.shopify.com/s/files/1/0887/0982/4795/files/016A9319.jpg?v=1765732314",
+            "https://cdn.shopify.com/s/files/1/0887/0982/4795/files/016A9321.jpg?v=1765732314",
+            "https://cdn.shopify.com/s/files/1/0887/0982/4795/files/016A9323.jpg?v=1765732314"
+        ]
+    },
+    {
+        "id": 10087594295579,
+        "name": "2620 Hoodie",
+        "description": "<p>Meet the 2620 Hoodie—a numbered classic that delivers timeless comfort with modern appeal. This reliable piece is your go-to for those moments when you need a dependable layer that just works. Soft fabric and a comfortable fit make it perfect for any occasion, from lazy Sundays to casual outings. Built to last through countless wears, it's the hoodie that becomes a wardrobe staple. Simple, effective, and always in style.</p>",
+        "vendor": "Kntd",
+        "product_type": "Hoodies",
+        "created_at": "2025-12-10T14:24:05+02:00",
+        "handle": "2620-hoodie",
+        "variants": [
+            {
+                "variant_id": 51467157373211,
+                "price": "552.63",
+                "available": true,
+                "option1": "White",
+                "option2": "S",
+                "option3": null
+            },
+            {
+                "variant_id": 51467157405979,
+                "price": "552.63",
+                "available": true,
+                "option1": "White",
+                "option2": "M",
+                "option3": null
+            },
+            {
+                "variant_id": 51467157438747,
+                "price": "552.63",
+                "available": true,
+                "option1": "White",
+                "option2": "L",
+                "option3": null
+            },
+            {
+                "variant_id": 51467157471515,
+                "price": "552.63",
+                "available": false,
+                "option1": "White",
+                "option2": "XL",
+                "option3": null
+            },
+            {
+                "variant_id": 51467157242139,
+                "price": "552.63",
+                "available": true,
+                "option1": "Light Beige",
+                "option2": "S",
+                "option3": null
+            },
+            {
+                "variant_id": 51467157274907,
+                "price": "552.63",
+                "available": false,
+                "option1": "Light Beige",
+                "option2": "M",
+                "option3": null
+            },
+            {
+                "variant_id": 51467157307675,
+                "price": "552.63",
+                "available": false,
+                "option1": "Light Beige",
+                "option2": "L",
+                "option3": null
+            },
+            {
+                "variant_id": 51467157340443,
+                "price": "552.63",
+                "available": false,
+                "option1": "Light Beige",
+                "option2": "XL",
+                "option3": null
+            },
+            {
+                "variant_id": 51467157111067,
+                "price": "552.63",
+                "available": false,
+                "option1": "Black",
+                "option2": "S",
+                "option3": null
+            },
+            {
+                "variant_id": 51467157143835,
+                "price": "552.63",
+                "available": false,
+                "option1": "Black",
+                "option2": "M",
+                "option3": null
+            },
+            {
+                "variant_id": 51467157176603,
+                "price": "552.63",
+                "available": false,
+                "option1": "Black",
+                "option2": "L",
+                "option3": null
+            },
+            {
+                "variant_id": 51467157209371,
+                "price": "552.63",
+                "available": false,
+                "option1": "Black",
+                "option2": "XL",
+                "option3": null
+            }
+        ],
+        "images": [
+            "https://cdn.shopify.com/s/files/1/0887/0982/4795/files/016A8793_7dbbee78-4e2d-4e96-a8ff-564f97018039.jpg?v=1765708140",
+            "https://cdn.shopify.com/s/files/1/0887/0982/4795/files/016A8794_77597e49-670a-42ab-ac50-97d184fc2699.jpg?v=1765708224",
+            "https://cdn.shopify.com/s/files/1/0887/0982/4795/files/016A8795_7154bf84-6118-4958-b520-b0faf34025a2.jpg?v=1765708302",
+            "https://cdn.shopify.com/s/files/1/0887/0982/4795/files/016A9275.jpg?v=1765729149",
+            "https://cdn.shopify.com/s/files/1/0887/0982/4795/files/016A9278.jpg?v=1765729149",
+            "https://cdn.shopify.com/s/files/1/0887/0982/4795/files/016A9280.jpg?v=1765729149",
+            "https://cdn.shopify.com/s/files/1/0887/0982/4795/files/016A9245.jpg?v=1765731436",
+            "https://cdn.shopify.com/s/files/1/0887/0982/4795/files/016A9246.jpg?v=1765731436",
+            "https://cdn.shopify.com/s/files/1/0887/0982/4795/files/016A9247.jpg?v=1765731437"
+        ]
+    },
+    {
+        "id": 10086836207899,
+        "name": "2623 Sweatshirt",
+        "description": "<p>Welcome the 2623 Sweatshirt—a numbered essential that's anything but ordinary. This reliable piece brings comfort and style together in perfect harmony, making it your new favorite go-to layer. Soft fabric and a relaxed fit mean you'll want to wear it constantly, whether you're lounging at home or out and about. Built to withstand endless wears and washes, it's the sweatshirt that becomes a true wardrobe workhorse. Dependable, cozy, and always ready.</p>",
+        "vendor": "Kntd",
+        "product_type": "Sweatshirts",
+        "created_at": "2025-12-10T13:34:54+02:00",
+        "handle": "2623-sweatshirt",
+        "variants": [
+            {
+                "variant_id": 51466260906267,
+                "price": "552.63",
+                "available": true,
+                "option1": "Black",
+                "option2": "S",
+                "option3": null
+            },
+            {
+                "variant_id": 51466260939035,
+                "price": "552.63",
+                "available": true,
+                "option1": "Black",
+                "option2": "M",
+                "option3": null
+            },
+            {
+                "variant_id": 51466260971803,
+                "price": "552.63",
+                "available": true,
+                "option1": "Black",
+                "option2": "L",
+                "option3": null
+            },
+            {
+                "variant_id": 51466261004571,
+                "price": "552.63",
+                "available": true,
+                "option1": "Black",
+                "option2": "XL",
+                "option3": null
+            },
+            {
+                "variant_id": 51466261037339,
+                "price": "552.63",
+                "available": true,
+                "option1": "White",
+                "option2": "S",
+                "option3": null
+            },
+            {
+                "variant_id": 51466261070107,
+                "price": "552.63",
+                "available": true,
+                "option1": "White",
+                "option2": "M",
+                "option3": null
+            },
+            {
+                "variant_id": 51466261102875,
+                "price": "552.63",
+                "available": true,
+                "option1": "White",
+                "option2": "L",
+                "option3": null
+            },
+            {
+                "variant_id": 51466261135643,
+                "price": "552.63",
+                "available": true,
+                "option1": "White",
+                "option2": "XL",
+                "option3": null
+            },
+            {
+                "variant_id": 51466261168411,
+                "price": "552.63",
+                "available": true,
+                "option1": "Brick",
+                "option2": "S",
+                "option3": null
+            },
+            {
+                "variant_id": 51466261201179,
+                "price": "552.63",
+                "available": true,
+                "option1": "Brick",
+                "option2": "M",
+                "option3": null
+            },
+            {
+                "variant_id": 51466261233947,
+                "price": "552.63",
+                "available": false,
+                "option1": "Brick",
+                "option2": "L",
+                "option3": null
+            },
+            {
+                "variant_id": 51466261266715,
+                "price": "552.63",
+                "available": true,
+                "option1": "Brick",
+                "option2": "XL",
+                "option3": null
+            }
+        ],
+        "images": [
+            "https://cdn.shopify.com/s/files/1/0887/0982/4795/files/016A8599_63b64729-81d7-422e-887d-83e15c5e9a36.jpg?v=1767601262",
+            "https://cdn.shopify.com/s/files/1/0887/0982/4795/files/016A8600_5483c468-9cad-4d20-8051-44af32c3a7c2.jpg?v=1767601262",
+            "https://cdn.shopify.com/s/files/1/0887/0982/4795/files/016A8601_bb005e04-313a-47f8-8078-80ef23754513.jpg?v=1767601262",
+            "https://cdn.shopify.com/s/files/1/0887/0982/4795/files/016A4454.jpg?v=1767601262",
+            "https://cdn.shopify.com/s/files/1/0887/0982/4795/files/016A4453.jpg?v=1767601262",
+            "https://cdn.shopify.com/s/files/1/0887/0982/4795/files/016A4455.jpg?v=1767601262",
+            "https://cdn.shopify.com/s/files/1/0887/0982/4795/files/016A8776.jpg?v=1767601262",
+            "https://cdn.shopify.com/s/files/1/0887/0982/4795/files/016A8777.jpg?v=1767601262",
+            "https://cdn.shopify.com/s/files/1/0887/0982/4795/files/016A8778.jpg?v=1767601262",
+            "https://cdn.shopify.com/s/files/1/0887/0982/4795/files/016A9292.jpg?v=1767601262",
+            "https://cdn.shopify.com/s/files/1/0887/0982/4795/files/016A9293.jpg?v=1767601262",
+            "https://cdn.shopify.com/s/files/1/0887/0982/4795/files/016A9294.jpg?v=1767601262",
+            "https://cdn.shopify.com/s/files/1/0887/0982/4795/files/016A9121_5ad7a5b0-6f8d-46f5-9777-7faafda10974.jpg?v=1767601262",
+            "https://cdn.shopify.com/s/files/1/0887/0982/4795/files/016A9123_7fcbd078-41de-439b-ac61-981ca9f86108.jpg?v=1767601262",
+            "https://cdn.shopify.com/s/files/1/0887/0982/4795/files/016A9125_b5762e61-5d58-402f-be13-204e93636099.jpg?v=1767601262",
+            "https://cdn.shopify.com/s/files/1/0887/0982/4795/files/016A9252.jpg?v=1767601262",
+            "https://cdn.shopify.com/s/files/1/0887/0982/4795/files/016A9254.jpg?v=1767601262",
+            "https://cdn.shopify.com/s/files/1/0887/0982/4795/files/016A9256.jpg?v=1767601262"
+        ]
+    },
+    {
+        "id": 9869590364443,
+        "name": "33 Tee",
+        "description": "<p><span data-sheets-root=\"1\">Ready to turn heads? This bold, oversized cotton tee isn't just comfortable it's your instant style upgrade. Made from premium, breathable cotton, it drapes perfectly for that effortlessly cool vibe. This statement piece layers like a dream and screams easy, confident style.</span></p>",
+        "vendor": "Zei",
+        "product_type": "T-Shirts",
+        "created_at": "2025-04-30T13:37:33+03:00",
+        "handle": "33-tee",
+        "variants": [
+            {
+                "variant_id": 50234097434907,
+                "price": "770.00",
+                "available": true,
+                "option1": "Grey",
+                "option2": "XS",
+                "option3": null
+            },
+            {
+                "variant_id": 50234097467675,
+                "price": "770.00",
+                "available": true,
+                "option1": "Grey",
+                "option2": "S",
+                "option3": null
+            },
+            {
+                "variant_id": 50234097500443,
+                "price": "770.00",
+                "available": true,
+                "option1": "Grey",
+                "option2": "M",
+                "option3": null
+            },
+            {
+                "variant_id": 50234097533211,
+                "price": "770.00",
+                "available": true,
+                "option1": "Grey",
+                "option2": "L",
+                "option3": null
+            },
+            {
+                "variant_id": 50234097565979,
+                "price": "770.00",
+                "available": true,
+                "option1": "Grey",
+                "option2": "XL",
+                "option3": null
+            },
+            {
+                "variant_id": 50234097598747,
+                "price": "770.00",
+                "available": false,
+                "option1": "Grey",
+                "option2": "2XL",
+                "option3": null
+            },
+            {
+                "variant_id": 50234097238299,
+                "price": "770.00",
+                "available": false,
+                "option1": "White",
+                "option2": "XS",
+                "option3": null
+            },
+            {
+                "variant_id": 50234097271067,
+                "price": "770.00",
+                "available": false,
+                "option1": "White",
+                "option2": "S",
+                "option3": null
+            },
+            {
+                "variant_id": 50234097303835,
+                "price": "770.00",
+                "available": false,
+                "option1": "White",
+                "option2": "M",
+                "option3": null
+            },
+            {
+                "variant_id": 50234097336603,
+                "price": "770.00",
+                "available": false,
+                "option1": "White",
+                "option2": "L",
+                "option3": null
+            },
+            {
+                "variant_id": 50234097369371,
+                "price": "770.00",
+                "available": false,
+                "option1": "White",
+                "option2": "XL",
+                "option3": null
+            },
+            {
+                "variant_id": 50234097402139,
+                "price": "770.00",
+                "available": false,
+                "option1": "White",
+                "option2": "2XL",
+                "option3": null
+            }
+        ],
+        "images": [
+            "https://cdn.shopify.com/s/files/1/0887/0982/4795/files/IMG_7026-2.jpg?v=1747057172",
+            "https://cdn.shopify.com/s/files/1/0887/0982/4795/files/IMG_7028-2.jpg?v=1747057172",
+            "https://cdn.shopify.com/s/files/1/0887/0982/4795/files/IMG_7029-2.jpg?v=1747057172"
+        ]
+    },
+    {
+        "id": 9889101676827,
+        "name": "401  Long Sleeve Shirt",
+        "description": null,
+        "vendor": "Navy",
+        "product_type": "Shirts",
+        "created_at": "2025-05-27T15:44:07+03:00",
+        "handle": "401-long-sleeve-shirt",
+        "variants": [
+            {
+                "variant_id": 50320033448219,
+                "price": "1450.00",
+                "available": false,
+                "option1": "Grey",
+                "option2": "S",
+                "option3": null
+            },
+            {
+                "variant_id": 50320033480987,
+                "price": "1450.00",
+                "available": false,
+                "option1": "Grey",
+                "option2": "M",
+                "option3": null
+            },
+            {
+                "variant_id": 50320033513755,
+                "price": "1450.00",
+                "available": false,
+                "option1": "Grey",
+                "option2": "L",
+                "option3": null
+            },
+            {
+                "variant_id": 50320033546523,
+                "price": "1450.00",
+                "available": false,
+                "option1": "Grey",
+                "option2": "XL",
+                "option3": null
+            },
+            {
+                "variant_id": 50320033579291,
+                "price": "1450.00",
+                "available": false,
+                "option1": "Grey",
+                "option2": "2XL",
+                "option3": null
+            },
+            {
+                "variant_id": 50320033284379,
+                "price": "1450.00",
+                "available": false,
+                "option1": "White",
+                "option2": "S",
+                "option3": null
+            },
+            {
+                "variant_id": 50320033317147,
+                "price": "1450.00",
+                "available": false,
+                "option1": "White",
+                "option2": "M",
+                "option3": null
+            },
+            {
+                "variant_id": 50320033349915,
+                "price": "1450.00",
+                "available": false,
+                "option1": "White",
+                "option2": "L",
+                "option3": null
+            },
+            {
+                "variant_id": 50320033382683,
+                "price": "1450.00",
+                "available": false,
+                "option1": "White",
+                "option2": "XL",
+                "option3": null
+            },
+            {
+                "variant_id": 50320033415451,
+                "price": "1450.00",
+                "available": false,
+                "option1": "White",
+                "option2": "2XL",
+                "option3": null
+            },
+            {
+                "variant_id": 50320033612059,
+                "price": "1450.00",
+                "available": false,
+                "option1": "Blue",
+                "option2": "S",
+                "option3": null
+            },
+            {
+                "variant_id": 50320033644827,
+                "price": "1450.00",
+                "available": false,
+                "option1": "Blue",
+                "option2": "M",
+                "option3": null
+            },
+            {
+                "variant_id": 50320033677595,
+                "price": "1450.00",
+                "available": false,
+                "option1": "Blue",
+                "option2": "L",
+                "option3": null
+            },
+            {
+                "variant_id": 50320033710363,
+                "price": "1450.00",
+                "available": false,
+                "option1": "Blue",
+                "option2": "XL",
+                "option3": null
+            },
+            {
+                "variant_id": 50320033743131,
+                "price": "1450.00",
+                "available": false,
+                "option1": "Blue",
+                "option2": "2XL",
+                "option3": null
+            }
+        ],
+        "images": [
+            "https://cdn.shopify.com/s/files/1/0887/0982/4795/files/273A0039.jpg?v=1749243893",
+            "https://cdn.shopify.com/s/files/1/0887/0982/4795/files/273A0040.jpg?v=1749243893",
+            "https://cdn.shopify.com/s/files/1/0887/0982/4795/files/273A0041.jpg?v=1749243893"
+        ]
+    },
+    {
+        "id": 9888392249627,
+        "name": "402 Short-Sleeve Shirt",
+        "description": null,
+        "vendor": "Navy",
+        "product_type": "Shirts",
+        "created_at": "2025-05-26T16:07:14+03:00",
+        "handle": "402-short-sleeve-shirt",
+        "variants": [
+            {
+                "variant_id": 50317696368923,
+                "price": "1400.00",
+                "available": false,
+                "option1": "Beige",
+                "option2": "S",
+                "option3": null
+            },
+            {
+                "variant_id": 50317696401691,
+                "price": "1400.00",
+                "available": false,
+                "option1": "Beige",
+                "option2": "M",
+                "option3": null
+            },
+            {
+                "variant_id": 50317696434459,
+                "price": "1400.00",
+                "available": false,
+                "option1": "Beige",
+                "option2": "L",
+                "option3": null
+            },
+            {
+                "variant_id": 50317696467227,
+                "price": "1400.00",
+                "available": false,
+                "option1": "Beige",
+                "option2": "XL",
+                "option3": null
+            },
+            {
+                "variant_id": 50317696499995,
+                "price": "1400.00",
+                "available": false,
+                "option1": "Beige",
+                "option2": "2XL",
+                "option3": null
+            },
+            {
+                "variant_id": 50317696532763,
+                "price": "1400.00",
+                "available": false,
+                "option1": "Grey",
+                "option2": "S",
+                "option3": null
+            },
+            {
+                "variant_id": 50317696565531,
+                "price": "1400.00",
+                "available": false,
+                "option1": "Grey",
+                "option2": "M",
+                "option3": null
+            },
+            {
+                "variant_id": 50317696598299,
+                "price": "1400.00",
+                "available": false,
+                "option1": "Grey",
+                "option2": "L",
+                "option3": null
+            },
+            {
+                "variant_id": 50317696631067,
+                "price": "1400.00",
+                "available": false,
+                "option1": "Grey",
+                "option2": "XL",
+                "option3": null
+            },
+            {
+                "variant_id": 50317696663835,
+                "price": "1400.00",
+                "available": false,
+                "option1": "Grey",
+                "option2": "2XL",
+                "option3": null
+            },
+            {
+                "variant_id": 50317696205083,
+                "price": "1400.00",
+                "available": false,
+                "option1": "White",
+                "option2": "S",
+                "option3": null
+            },
+            {
+                "variant_id": 50317696237851,
+                "price": "1400.00",
+                "available": false,
+                "option1": "White",
+                "option2": "M",
+                "option3": null
+            },
+            {
+                "variant_id": 50317696270619,
+                "price": "1400.00",
+                "available": false,
+                "option1": "White",
+                "option2": "L",
+                "option3": null
+            },
+            {
+                "variant_id": 50317696303387,
+                "price": "1400.00",
+                "available": false,
+                "option1": "White",
+                "option2": "XL",
+                "option3": null
+            },
+            {
+                "variant_id": 50317696336155,
+                "price": "1400.00",
+                "available": false,
+                "option1": "White",
+                "option2": "2XL",
+                "option3": null
+            }
+        ],
+        "images": [
+            "https://cdn.shopify.com/s/files/1/0887/0982/4795/files/273A9243.jpg?v=1748779951",
+            "https://cdn.shopify.com/s/files/1/0887/0982/4795/files/273A9244.jpg?v=1748779951",
+            "https://cdn.shopify.com/s/files/1/0887/0982/4795/files/273A9247.jpg?v=1748779951"
+        ]
+    },
+    {
+        "id": 9741943177499,
+        "name": "90's Washed Denim",
+        "description": "<p><span>Experience ultimate comfort and effortless style with our relaxed fit denim jeans. The soft, worn-in fabric and mid-rise waist create a laid-back, effortlessly cool look that’s perfect for any occasion.</span></p>",
+        "vendor": "NH Designs",
+        "product_type": "Denim",
+        "created_at": "2024-11-03T16:49:55+02:00",
+        "handle": "90s-washed-denim",
+        "variants": [
+            {
+                "variant_id": 49605378179355,
+                "price": "1400.00",
+                "available": true,
+                "option1": "Black",
+                "option2": "34",
+                "option3": null
+            },
+            {
+                "variant_id": 49605378212123,
+                "price": "1400.00",
+                "available": false,
+                "option1": "Black",
+                "option2": "36",
+                "option3": null
+            },
+            {
+                "variant_id": 49605378244891,
+                "price": "1400.00",
+                "available": false,
+                "option1": "Black",
+                "option2": "38",
+                "option3": null
+            },
+            {
+                "variant_id": 49605378277659,
+                "price": "1400.00",
+                "available": false,
+                "option1": "Black",
+                "option2": "40",
+                "option3": null
+            },
+            {
+                "variant_id": 49605378310427,
+                "price": "1400.00",
+                "available": true,
+                "option1": "Black",
+                "option2": "42",
+                "option3": null
+            },
+            {
+                "variant_id": 49605378343195,
+                "price": "1400.00",
+                "available": false,
+                "option1": "Black",
+                "option2": "44",
+                "option3": null
+            },
+            {
+                "variant_id": 49605378375963,
+                "price": "1400.00",
+                "available": false,
+                "option1": "Black",
+                "option2": "46",
+                "option3": null
+            }
+        ],
+        "images": [
+            "https://cdn.shopify.com/s/files/1/0887/0982/4795/files/CCxGo-Native-498.jpg?v=1730721836",
+            "https://cdn.shopify.com/s/files/1/0887/0982/4795/files/CCxGo-Native-500.jpg?v=1730721835",
+            "https://cdn.shopify.com/s/files/1/0887/0982/4795/files/CCxGo-Native-501.jpg?v=1730721835",
+            "https://cdn.shopify.com/s/files/1/0887/0982/4795/files/CCxGo-Native-499.jpg?v=1730721835"
+        ]
+    },
+    {
+        "id": 9888391921947,
+        "name": "9004 Denim",
+        "description": "<p>Meet 9004 Denim—the jeans that get the job done with style to spare! Engineered for everyday wear, these denims combine reliability with undeniable cool factor. Whether you're running errands, catching up with friends, or just living your best life, 9004 Denim rises to every occasion. With a fit that feels just right and a quality that lasts, these jeans become your trusted companion through thick and thin. Pair them with literally anything and feel instantly put-together. Because great denim should work as hard as you do—and look amazing doing it!</p>",
+        "vendor": "Navy",
+        "product_type": "Denim",
+        "created_at": "2025-05-26T16:07:03+03:00",
+        "handle": "9004-denim",
+        "variants": [
+            {
+                "variant_id": 50317690634523,
+                "price": "600.00",
+                "available": false,
+                "option1": "Light Blue",
+                "option2": "30",
+                "option3": null
+            },
+            {
+                "variant_id": 50317690667291,
+                "price": "600.00",
+                "available": false,
+                "option1": "Light Blue",
+                "option2": "32",
+                "option3": null
+            },
+            {
+                "variant_id": 50317690700059,
+                "price": "600.00",
+                "available": false,
+                "option1": "Light Blue",
+                "option2": "34",
+                "option3": null
+            },
+            {
+                "variant_id": 50317690732827,
+                "price": "600.00",
+                "available": false,
+                "option1": "Light Blue",
+                "option2": "36",
+                "option3": null
+            },
+            {
+                "variant_id": 50317690765595,
+                "price": "600.00",
+                "available": false,
+                "option1": "Light Blue",
+                "option2": "38",
+                "option3": null
+            },
+            {
+                "variant_id": 50317690798363,
+                "price": "600.00",
+                "available": false,
+                "option1": "Light Blue",
+                "option2": "40",
+                "option3": null
+            },
+            {
+                "variant_id": 50317690831131,
+                "price": "600.00",
+                "available": true,
+                "option1": "Blue",
+                "option2": "30",
+                "option3": null
+            },
+            {
+                "variant_id": 50317690863899,
+                "price": "600.00",
+                "available": false,
+                "option1": "Blue",
+                "option2": "32",
+                "option3": null
+            },
+            {
+                "variant_id": 50317690896667,
+                "price": "600.00",
+                "available": false,
+                "option1": "Blue",
+                "option2": "34",
+                "option3": null
+            },
+            {
+                "variant_id": 50317690929435,
+                "price": "600.00",
+                "available": false,
+                "option1": "Blue",
+                "option2": "36",
+                "option3": null
+            },
+            {
+                "variant_id": 50317690962203,
+                "price": "600.00",
+                "available": false,
+                "option1": "Blue",
+                "option2": "38",
+                "option3": null
+            },
+            {
+                "variant_id": 50317690994971,
+                "price": "600.00",
+                "available": false,
+                "option1": "Blue",
+                "option2": "40",
+                "option3": null
+            },
+            {
+                "variant_id": 50317691027739,
+                "price": "600.00",
+                "available": false,
+                "option1": "Grey",
+                "option2": "30",
+                "option3": null
+            },
+            {
+                "variant_id": 50317691060507,
+                "price": "600.00",
+                "available": false,
+                "option1": "Grey",
+                "option2": "32",
+                "option3": null
+            },
+            {
+                "variant_id": 50317691093275,
+                "price": "600.00",
+                "available": false,
+                "option1": "Grey",
+                "option2": "34",
+                "option3": null
+            },
+            {
+                "variant_id": 50317691126043,
+                "price": "600.00",
+                "available": false,
+                "option1": "Grey",
+                "option2": "36",
+                "option3": null
+            },
+            {
+                "variant_id": 50317691158811,
+                "price": "600.00",
+                "available": false,
+                "option1": "Grey",
+                "option2": "38",
+                "option3": null
+            },
+            {
+                "variant_id": 50317691191579,
+                "price": "600.00",
+                "available": false,
+                "option1": "Grey",
+                "option2": "40",
+                "option3": null
+            },
+            {
+                "variant_id": 50317690437915,
+                "price": "600.00",
+                "available": false,
+                "option1": "Black",
+                "option2": "30",
+                "option3": null
+            },
+            {
+                "variant_id": 50317690470683,
+                "price": "600.00",
+                "available": false,
+                "option1": "Black",
+                "option2": "32",
+                "option3": null
+            },
+            {
+                "variant_id": 50317690503451,
+                "price": "600.00",
+                "available": false,
+                "option1": "Black",
+                "option2": "34",
+                "option3": null
+            },
+            {
+                "variant_id": 50317690536219,
+                "price": "600.00",
+                "available": false,
+                "option1": "Black",
+                "option2": "36",
+                "option3": null
+            },
+            {
+                "variant_id": 50317690568987,
+                "price": "600.00",
+                "available": false,
+                "option1": "Black",
+                "option2": "38",
+                "option3": null
+            },
+            {
+                "variant_id": 50317690601755,
+                "price": "600.00",
+                "available": false,
+                "option1": "Black",
+                "option2": "40",
+                "option3": null
+            }
+        ],
+        "images": [
+            "https://cdn.shopify.com/s/files/1/0887/0982/4795/files/273A8908.jpg?v=1748358192",
+            "https://cdn.shopify.com/s/files/1/0887/0982/4795/files/273A8912.jpg?v=1748358192",
+            "https://cdn.shopify.com/s/files/1/0887/0982/4795/files/273A8915.jpg?v=1748358192",
+            "https://cdn.shopify.com/s/files/1/0887/0982/4795/files/273A9028.jpg?v=1748775671",
+            "https://cdn.shopify.com/s/files/1/0887/0982/4795/files/273A9029.jpg?v=1748775671",
+            "https://cdn.shopify.com/s/files/1/0887/0982/4795/files/273A9031.jpg?v=1748775671",
+            "https://cdn.shopify.com/s/files/1/0887/0982/4795/files/273A9034.jpg?v=1748775671",
+            "https://cdn.shopify.com/s/files/1/0887/0982/4795/files/016A9011_eab9b8e5-5b97-4c29-aa5e-d852a2a530fc.jpg?v=1765713668",
+            "https://cdn.shopify.com/s/files/1/0887/0982/4795/files/016A9013_0467d909-3843-4df6-b25b-82d108008182.jpg?v=1765713673",
+            "https://cdn.shopify.com/s/files/1/0887/0982/4795/files/016A9015_863ecd3c-7301-48d2-93e4-558887bbccf3.jpg?v=1765713794"
+        ]
+    },
+    {
+        "id": 10014607868187,
+        "name": "Absolut Sweatshirt",
+        "description": "<p>Upgrade your casual wardrobe with the Absolut Sweatshirt, designed for superior comfort and effortless style. Crafted from premium soft fabric, it delivers a cozy fit that’s perfect for any season. Its clean, modern silhouette makes it easy to pair with your favorite pieces, ensuring you look polished whether you're out or relaxing at home. Embrace everyday versatility with this essential sweatshirt.</p>",
+        "vendor": "Chaos",
+        "product_type": "Sweatshirts",
+        "created_at": "2025-10-20T11:44:16+03:00",
+        "handle": "absolute-sweater",
+        "variants": [
+            {
+                "variant_id": 51201741226267,
+                "price": "800.00",
+                "available": true,
+                "option1": "White",
+                "option2": "XS",
+                "option3": null
+            },
+            {
+                "variant_id": 51201741259035,
+                "price": "800.00",
+                "available": false,
+                "option1": "White",
+                "option2": "S",
+                "option3": null
+            },
+            {
+                "variant_id": 51201741291803,
+                "price": "800.00",
+                "available": true,
+                "option1": "White",
+                "option2": "M",
+                "option3": null
+            },
+            {
+                "variant_id": 51201741324571,
+                "price": "800.00",
+                "available": true,
+                "option1": "White",
+                "option2": "L",
+                "option3": null
+            }
+        ],
+        "images": [
+            "https://cdn.shopify.com/s/files/1/0887/0982/4795/files/1U6A5870.jpg?v=1761207429",
+            "https://cdn.shopify.com/s/files/1/0887/0982/4795/files/1U6A5871.jpg?v=1761207429",
+            "https://cdn.shopify.com/s/files/1/0887/0982/4795/files/1U6A5872.jpg?v=1761207429",
+            "https://cdn.shopify.com/s/files/1/0887/0982/4795/files/1U6A5237.jpg?v=1761207429",
+            "https://cdn.shopify.com/s/files/1/0887/0982/4795/files/1U6A5240.jpg?v=1761207429",
+            "https://cdn.shopify.com/s/files/1/0887/0982/4795/files/1U6A5242.jpg?v=1761207429"
+        ]
+    },
+    {
+        "id": 10014630773019,
+        "name": "Aesthetic Sweatshirt",
+        "description": "<p>Elevate your everyday style with the Aesthetic T-Shirt, designed for effortless cool and comfort. Made from soft, breathable fabric, this tee provides a perfect fit that moves with you. Its clean design makes it a versatile staple, ideal for layering or wearing solo. Refresh your wardrobe with this essential piece that combines simplicity and style for a look that’s always on point.</p>",
+        "vendor": "Salty",
+        "product_type": "Sweatshirts",
+        "created_at": "2025-10-20T13:25:07+03:00",
+        "handle": "aesthetic-t-shirt",
+        "variants": [
+            {
+                "variant_id": 51201851687195,
+                "price": "526.32",
+                "available": false,
+                "option1": "Olive",
+                "option2": "S",
+                "option3": null
+            },
+            {
+                "variant_id": 51201851719963,
+                "price": "526.32",
+                "available": false,
+                "option1": "Olive",
+                "option2": "M",
+                "option3": null
+            },
+            {
+                "variant_id": 51201851752731,
+                "price": "526.32",
+                "available": false,
+                "option1": "Olive",
+                "option2": "L",
+                "option3": null
+            },
+            {
+                "variant_id": 51201851588891,
+                "price": "526.32",
+                "available": true,
+                "option1": "Cafe",
+                "option2": "S",
+                "option3": null
+            },
+            {
+                "variant_id": 51201851621659,
+                "price": "526.32",
+                "available": true,
+                "option1": "Cafe",
+                "option2": "M",
+                "option3": null
+            },
+            {
+                "variant_id": 51201851654427,
+                "price": "526.32",
+                "available": true,
+                "option1": "Cafe",
+                "option2": "L",
+                "option3": null
+            },
+            {
+                "variant_id": 51201851457819,
+                "price": "526.32",
+                "available": false,
+                "option1": "Black",
+                "option2": "S",
+                "option3": null
+            },
+            {
+                "variant_id": 51201851523355,
+                "price": "526.32",
+                "available": false,
+                "option1": "Black",
+                "option2": "M",
+                "option3": null
+            },
+            {
+                "variant_id": 51201851556123,
+                "price": "526.32",
+                "available": false,
+                "option1": "Black",
+                "option2": "L",
+                "option3": null
+            }
+        ],
+        "images": [
+            "https://cdn.shopify.com/s/files/1/0887/0982/4795/files/1U6A5742.jpg?v=1761052665",
+            "https://cdn.shopify.com/s/files/1/0887/0982/4795/files/1U6A5741.jpg?v=1761052819",
+            "https://cdn.shopify.com/s/files/1/0887/0982/4795/files/1U6A5743.jpg?v=1761052845",
+            "https://cdn.shopify.com/s/files/1/0887/0982/4795/files/1U6A5977.jpg?v=1761137359",
+            "https://cdn.shopify.com/s/files/1/0887/0982/4795/files/1U6A5978.jpg?v=1761137359",
+            "https://cdn.shopify.com/s/files/1/0887/0982/4795/files/1U6A5979.jpg?v=1761137359",
+            "https://cdn.shopify.com/s/files/1/0887/0982/4795/files/1U6A5878.jpg?v=1761206297",
+            "https://cdn.shopify.com/s/files/1/0887/0982/4795/files/1U6A5881_1.jpg?v=1761206297",
+            "https://cdn.shopify.com/s/files/1/0887/0982/4795/files/1U6A5882.jpg?v=1761206297",
+            "https://cdn.shopify.com/s/files/1/0887/0982/4795/files/1U6A5749.jpg?v=1761206297",
+            "https://cdn.shopify.com/s/files/1/0887/0982/4795/files/1U6A5750.jpg?v=1761206297",
+            "https://cdn.shopify.com/s/files/1/0887/0982/4795/files/1U6A5751.jpg?v=1761206297",
+            "https://cdn.shopify.com/s/files/1/0887/0982/4795/files/1U6A5862.jpg?v=1761137359",
+            "https://cdn.shopify.com/s/files/1/0887/0982/4795/files/1U6A5863.jpg?v=1761137359",
+            "https://cdn.shopify.com/s/files/1/0887/0982/4795/files/1U6A5864.jpg?v=1761137359",
+            "https://cdn.shopify.com/s/files/1/0887/0982/4795/files/1U6A5944.jpg?v=1761137359",
+            "https://cdn.shopify.com/s/files/1/0887/0982/4795/files/1U6A5945.jpg?v=1761137359",
+            "https://cdn.shopify.com/s/files/1/0887/0982/4795/files/1U6A5946.jpg?v=1761137359"
+        ]
+    },
+    {
+        "id": 9898685268251,
+        "name": "Alexandria T-Shirt",
+        "description": null,
+        "vendor": "Ordinary Product",
+        "product_type": "T-Shirts",
+        "created_at": "2025-06-12T16:36:55+03:00",
+        "handle": "alexandria-t-shirt",
+        "variants": [
+            {
+                "variant_id": 50366450336027,
+                "price": "1000.00",
+                "available": false,
+                "option1": "Jade Green",
+                "option2": "XS",
+                "option3": null
+            },
+            {
+                "variant_id": 50366450368795,
+                "price": "1000.00",
+                "available": false,
+                "option1": "Jade Green",
+                "option2": "S",
+                "option3": null
+            },
+            {
+                "variant_id": 50366450401563,
+                "price": "1000.00",
+                "available": true,
+                "option1": "Jade Green",
+                "option2": "M",
+                "option3": null
+            },
+            {
+                "variant_id": 50366450434331,
+                "price": "1000.00",
+                "available": true,
+                "option1": "Jade Green",
+                "option2": "L",
+                "option3": null
+            },
+            {
+                "variant_id": 50366450467099,
+                "price": "1000.00",
+                "available": true,
+                "option1": "Jade Green",
+                "option2": "XL",
+                "option3": null
+            },
+            {
+                "variant_id": 50366450499867,
+                "price": "1000.00",
+                "available": false,
+                "option1": "Jade Green",
+                "option2": "2XL",
+                "option3": null
+            },
+            {
+                "variant_id": 50366450532635,
+                "price": "1000.00",
+                "available": false,
+                "option1": "Black",
+                "option2": "XS",
+                "option3": null
+            },
+            {
+                "variant_id": 50366450565403,
+                "price": "1000.00",
+                "available": true,
+                "option1": "Black",
+                "option2": "S",
+                "option3": null
+            },
+            {
+                "variant_id": 50366450598171,
+                "price": "1000.00",
+                "available": false,
+                "option1": "Black",
+                "option2": "M",
+                "option3": null
+            },
+            {
+                "variant_id": 50366450630939,
+                "price": "1000.00",
+                "available": false,
+                "option1": "Black",
+                "option2": "L",
+                "option3": null
+            },
+            {
+                "variant_id": 50366450663707,
+                "price": "1000.00",
+                "available": false,
+                "option1": "Black",
+                "option2": "XL",
+                "option3": null
+            },
+            {
+                "variant_id": 50366450696475,
+                "price": "1000.00",
+                "available": true,
+                "option1": "Black",
+                "option2": "2XL",
+                "option3": null
+            },
+            {
+                "variant_id": 50366450729243,
+                "price": "1000.00",
+                "available": false,
+                "option1": "Paramount",
+                "option2": "XS",
+                "option3": null
+            },
+            {
+                "variant_id": 50366450762011,
+                "price": "1000.00",
+                "available": false,
+                "option1": "Paramount",
+                "option2": "S",
+                "option3": null
+            },
+            {
+                "variant_id": 50366450794779,
+                "price": "1000.00",
+                "available": false,
+                "option1": "Paramount",
+                "option2": "M",
+                "option3": null
+            },
+            {
+                "variant_id": 50366450827547,
+                "price": "1000.00",
+                "available": false,
+                "option1": "Paramount",
+                "option2": "L",
+                "option3": null
+            },
+            {
+                "variant_id": 50366450860315,
+                "price": "1000.00",
+                "available": false,
+                "option1": "Paramount",
+                "option2": "XL",
+                "option3": null
+            },
+            {
+                "variant_id": 50366450893083,
+                "price": "1000.00",
+                "available": false,
+                "option1": "Paramount",
+                "option2": "2XL",
+                "option3": null
+            }
+        ],
+        "images": [
+            "https://cdn.shopify.com/s/files/1/0887/0982/4795/files/022A5091.jpg?v=1750673980",
+            "https://cdn.shopify.com/s/files/1/0887/0982/4795/files/022A5092.jpg?v=1750673980",
+            "https://cdn.shopify.com/s/files/1/0887/0982/4795/files/022A5093.jpg?v=1750673980",
+            "https://cdn.shopify.com/s/files/1/0887/0982/4795/files/022A5404.jpg?v=1750673980",
+            "https://cdn.shopify.com/s/files/1/0887/0982/4795/files/022A5405.jpg?v=1750673980",
+            "https://cdn.shopify.com/s/files/1/0887/0982/4795/files/022A5406.jpg?v=1750673980",
+            "https://cdn.shopify.com/s/files/1/0887/0982/4795/files/022A5149.jpg?v=1750673980",
+            "https://cdn.shopify.com/s/files/1/0887/0982/4795/files/022A5150.jpg?v=1750673980",
+            "https://cdn.shopify.com/s/files/1/0887/0982/4795/files/022A5151.jpg?v=1750673980",
+            "https://cdn.shopify.com/s/files/1/0887/0982/4795/files/022A5038.jpg?v=1750673980",
+            "https://cdn.shopify.com/s/files/1/0887/0982/4795/files/022A5040.jpg?v=1750673980",
+            "https://cdn.shopify.com/s/files/1/0887/0982/4795/files/022A5043.jpg?v=1750673980"
+        ]
+    },
+    {
+        "id": 9898685628699,
+        "name": "All Star Shorts",
+        "description": null,
+        "vendor": "Slack",
+        "product_type": "Shorts",
+        "created_at": "2025-06-12T16:37:09+03:00",
+        "handle": "all-stars-shorts",
+        "variants": [
+            {
+                "variant_id": 50366459445531,
+                "price": "800.00",
+                "available": false,
+                "option1": "Black",
+                "option2": "S",
+                "option3": null
+            },
+            {
+                "variant_id": 50366459478299,
+                "price": "800.00",
+                "available": false,
+                "option1": "Black",
+                "option2": "M",
+                "option3": null
+            },
+            {
+                "variant_id": 50366459511067,
+                "price": "800.00",
+                "available": false,
+                "option1": "Black",
+                "option2": "L",
+                "option3": null
+            },
+            {
+                "variant_id": 50366459248923,
+                "price": "800.00",
+                "available": false,
+                "option1": "Brown",
+                "option2": "S",
+                "option3": null
+            },
+            {
+                "variant_id": 50366459281691,
+                "price": "800.00",
+                "available": false,
+                "option1": "Brown",
+                "option2": "M",
+                "option3": null
+            },
+            {
+                "variant_id": 50366459314459,
+                "price": "800.00",
+                "available": false,
+                "option1": "Brown",
+                "option2": "L",
+                "option3": null
+            },
+            {
+                "variant_id": 50366459347227,
+                "price": "800.00",
+                "available": false,
+                "option1": "Blue",
+                "option2": "S",
+                "option3": null
+            },
+            {
+                "variant_id": 50366459379995,
+                "price": "800.00",
+                "available": false,
+                "option1": "Blue",
+                "option2": "M",
+                "option3": null
+            },
+            {
+                "variant_id": 50366459412763,
+                "price": "800.00",
+                "available": false,
+                "option1": "Blue",
+                "option2": "L",
+                "option3": null
+            }
+        ],
+        "images": [
+            "https://cdn.shopify.com/s/files/1/0887/0982/4795/files/022A4943.jpg?v=1750668395",
+            "https://cdn.shopify.com/s/files/1/0887/0982/4795/files/022A4945.jpg?v=1750668395",
+            "https://cdn.shopify.com/s/files/1/0887/0982/4795/files/022A4947.jpg?v=1750668395",
+            "https://cdn.shopify.com/s/files/1/0887/0982/4795/files/022A4903.jpg?v=1750668395",
+            "https://cdn.shopify.com/s/files/1/0887/0982/4795/files/022A4905.jpg?v=1750668395"
+        ]
+    },
+    {
+        "id": 9898685661467,
+        "name": "All Star T-Shirt",
+        "description": null,
+        "vendor": "Slack",
+        "product_type": "T-Shirts",
+        "created_at": "2025-06-12T16:37:10+03:00",
+        "handle": "all-stars-t-shirt",
+        "variants": [
+            {
+                "variant_id": 50366459543835,
+                "price": "900.00",
+                "available": false,
+                "option1": "Black",
+                "option2": "S",
+                "option3": null
+            },
+            {
+                "variant_id": 50366459576603,
+                "price": "900.00",
+                "available": false,
+                "option1": "Black",
+                "option2": "M",
+                "option3": null
+            },
+            {
+                "variant_id": 50366459609371,
+                "price": "900.00",
+                "available": false,
+                "option1": "Black",
+                "option2": "L",
+                "option3": null
+            },
+            {
+                "variant_id": 50366459642139,
+                "price": "900.00",
+                "available": false,
+                "option1": "Brown",
+                "option2": "S",
+                "option3": null
+            },
+            {
+                "variant_id": 50366459674907,
+                "price": "900.00",
+                "available": false,
+                "option1": "Brown",
+                "option2": "M",
+                "option3": null
+            },
+            {
+                "variant_id": 50366459707675,
+                "price": "900.00",
+                "available": false,
+                "option1": "Brown",
+                "option2": "L",
+                "option3": null
+            },
+            {
+                "variant_id": 50366459740443,
+                "price": "900.00",
+                "available": false,
+                "option1": "Blue",
+                "option2": "S",
+                "option3": null
+            },
+            {
+                "variant_id": 50366459773211,
+                "price": "900.00",
+                "available": false,
+                "option1": "Blue",
+                "option2": "M",
+                "option3": null
+            },
+            {
+                "variant_id": 50366459805979,
+                "price": "900.00",
+                "available": false,
+                "option1": "Blue",
+                "option2": "L",
+                "option3": null
+            }
+        ],
+        "images": [
+            "https://cdn.shopify.com/s/files/1/0887/0982/4795/files/022A5235.jpg?v=1750668133",
+            "https://cdn.shopify.com/s/files/1/0887/0982/4795/files/022A5236.jpg?v=1750668133",
+            "https://cdn.shopify.com/s/files/1/0887/0982/4795/files/022A5237.jpg?v=1750668133",
+            "https://cdn.shopify.com/s/files/1/0887/0982/4795/files/022A5292.jpg?v=1750668133",
+            "https://cdn.shopify.com/s/files/1/0887/0982/4795/files/022A5293_1.jpg?v=1750668133",
+            "https://cdn.shopify.com/s/files/1/0887/0982/4795/files/022A5294.jpg?v=1750668133"
+        ]
+    },
+    {
+        "id": 10087653998875,
+        "name": "Among Stars Hoodie",
+        "description": "<p>Reach for the stars with the Among Stars Hoodie—a celestial escape wrapped in pure comfort. This dreamy piece brings cosmic vibes to your everyday rotation, perfect for stargazers and daydreamers alike. Cozy fabric and a relaxed fit make it your go-to for those moments when you need to disappear into your own world. Layer it, lounge in it, or wear it solo—either way, you're guaranteed comfort that's out of this world. Let your imagination soar.</p>",
+        "vendor": "Cave",
+        "product_type": "Hoodies",
+        "created_at": "2025-12-10T15:12:04+02:00",
+        "handle": "among-stars-hoodie",
+        "variants": [
+            {
+                "variant_id": 51467432427803,
+                "price": "868.42",
+                "available": false,
+                "option1": "Dark Grey",
+                "option2": "S",
+                "option3": null
+            },
+            {
+                "variant_id": 51467432460571,
+                "price": "868.42",
+                "available": true,
+                "option1": "Dark Grey",
+                "option2": "M",
+                "option3": null
+            },
+            {
+                "variant_id": 51467432493339,
+                "price": "868.42",
+                "available": true,
+                "option1": "Dark Grey",
+                "option2": "L",
+                "option3": null
+            },
+            {
+                "variant_id": 51467432526107,
+                "price": "868.42",
+                "available": true,
+                "option1": "Dark Grey",
+                "option2": "XL",
+                "option3": null
+            }
+        ],
+        "images": [
+            "https://cdn.shopify.com/s/files/1/0887/0982/4795/files/016A8584_ea634e12-85f7-4a87-af14-2d7657d8f34d.jpg?v=1765722966",
+            "https://cdn.shopify.com/s/files/1/0887/0982/4795/files/016A8585.jpg?v=1765723041",
+            "https://cdn.shopify.com/s/files/1/0887/0982/4795/files/016A8586.jpg?v=1765723093",
+            "https://cdn.shopify.com/s/files/1/0887/0982/4795/files/016A9285.jpg?v=1765728246",
+            "https://cdn.shopify.com/s/files/1/0887/0982/4795/files/016A9288.jpg?v=1765728246",
+            "https://cdn.shopify.com/s/files/1/0887/0982/4795/files/016A9290.jpg?v=1765728246"
+        ]
+    },
+    {
+        "id": 10087646429467,
+        "name": "Applique Hoodie",
+        "description": "<p>Discover the Applique Hoodie—where texture meets comfort in the most delightful way. Detailed appliqué work adds visual interest and personality to this cozy essential, making it stand out from the crowd. Perfect for layering or wearing solo, it's the hoodie that sparks compliments wherever you go. Soft fabric and thoughtful design come together to create a piece you'll reach for again and again. Simple details, serious style impact.</p>",
+        "vendor": "Avelle",
+        "product_type": "Hoodies",
+        "created_at": "2025-12-10T14:50:27+02:00",
+        "handle": "applique-hoodie",
+        "variants": [
+            {
+                "variant_id": 51467307712795,
+                "price": "1000.00",
+                "available": true,
+                "option1": "Dark Grey",
+                "option2": "S",
+                "option3": null
+            },
+            {
+                "variant_id": 51467307745563,
+                "price": "1000.00",
+                "available": true,
+                "option1": "Dark Grey",
+                "option2": "M",
+                "option3": null
+            },
+            {
+                "variant_id": 51467307778331,
+                "price": "1000.00",
+                "available": true,
+                "option1": "Dark Grey",
+                "option2": "L",
+                "option3": null
+            },
+            {
+                "variant_id": 51467307811099,
+                "price": "1000.00",
+                "available": false,
+                "option1": "Dark Grey",
+                "option2": "XL",
+                "option3": null
+            },
+            {
+                "variant_id": 51467307843867,
+                "price": "1000.00",
+                "available": true,
+                "option1": "Beige",
+                "option2": "S",
+                "option3": null
+            },
+            {
+                "variant_id": 51467307876635,
+                "price": "1000.00",
+                "available": true,
+                "option1": "Beige",
+                "option2": "M",
+                "option3": null
+            },
+            {
+                "variant_id": 51467307909403,
+                "price": "1000.00",
+                "available": true,
+                "option1": "Beige",
+                "option2": "L",
+                "option3": null
+            },
+            {
+                "variant_id": 51467307942171,
+                "price": "1000.00",
+                "available": true,
+                "option1": "Beige",
+                "option2": "XL",
+                "option3": null
+            },
+            {
+                "variant_id": 51467307581723,
+                "price": "1000.00",
+                "available": true,
+                "option1": "Black",
+                "option2": "S",
+                "option3": null
+            },
+            {
+                "variant_id": 51467307614491,
+                "price": "1000.00",
+                "available": true,
+                "option1": "Black",
+                "option2": "M",
+                "option3": null
+            },
+            {
+                "variant_id": 51467307647259,
+                "price": "1000.00",
+                "available": true,
+                "option1": "Black",
+                "option2": "L",
+                "option3": null
+            },
+            {
+                "variant_id": 51467307680027,
+                "price": "1000.00",
+                "available": false,
+                "option1": "Black",
+                "option2": "XL",
+                "option3": null
+            }
+        ],
+        "images": [
+            "https://cdn.shopify.com/s/files/1/0887/0982/4795/files/016A8871.jpg?v=1765806658",
+            "https://cdn.shopify.com/s/files/1/0887/0982/4795/files/016A8873.jpg?v=1765814810",
+            "https://cdn.shopify.com/s/files/1/0887/0982/4795/files/016A8875.jpg?v=1765814810",
+            "https://cdn.shopify.com/s/files/1/0887/0982/4795/files/016A9214.jpg?v=1765814810",
+            "https://cdn.shopify.com/s/files/1/0887/0982/4795/files/016A9216.jpg?v=1765814810",
+            "https://cdn.shopify.com/s/files/1/0887/0982/4795/files/016A9218.jpg?v=1765814810",
+            "https://cdn.shopify.com/s/files/1/0887/0982/4795/files/016A8666.jpg?v=1765814810",
+            "https://cdn.shopify.com/s/files/1/0887/0982/4795/files/016A8668_582208a2-7457-410d-9726-c6138fe13441.jpg?v=1765814810",
+            "https://cdn.shopify.com/s/files/1/0887/0982/4795/files/016A8670_9837f6c8-0599-4a01-ae54-ce27e34e4087.jpg?v=1765814810",
+            "https://cdn.shopify.com/s/files/1/0887/0982/4795/files/016A3967-Copy.jpg?v=1767710901",
+            "https://cdn.shopify.com/s/files/1/0887/0982/4795/files/016A3969-Copy.jpg?v=1767710901",
+            "https://cdn.shopify.com/s/files/1/0887/0982/4795/files/016A3971.jpg?v=1767710901",
+            "https://cdn.shopify.com/s/files/1/0887/0982/4795/files/016A8894.jpg?v=1767710901",
+            "https://cdn.shopify.com/s/files/1/0887/0982/4795/files/016A8896.jpg?v=1767710901",
+            "https://cdn.shopify.com/s/files/1/0887/0982/4795/files/016A8898_abbffaf2-c115-4c16-a787-c484710cf600.jpg?v=1767710901",
+            "https://cdn.shopify.com/s/files/1/0887/0982/4795/files/016A9168.jpg?v=1767710901",
+            "https://cdn.shopify.com/s/files/1/0887/0982/4795/files/016A9164.jpg?v=1767710901",
+            "https://cdn.shopify.com/s/files/1/0887/0982/4795/files/016A9170.jpg?v=1767710901"
+        ]
+    },
+    {
+        "id": 9889101021467,
+        "name": "Arabic T-Shirt",
+        "description": null,
+        "vendor": "Drift",
+        "product_type": "T-Shirts",
+        "created_at": "2025-05-27T15:43:50+03:00",
+        "handle": "arabic-t-shirt",
+        "variants": [
+            {
+                "variant_id": 50320027681051,
+                "price": "900.00",
+                "available": false,
+                "option1": "White",
+                "option2": "S",
+                "option3": null
+            },
+            {
+                "variant_id": 50320027713819,
+                "price": "900.00",
+                "available": false,
+                "option1": "White",
+                "option2": "M",
+                "option3": null
+            },
+            {
+                "variant_id": 50320027746587,
+                "price": "900.00",
+                "available": false,
+                "option1": "White",
+                "option2": "L",
+                "option3": null
+            },
+            {
+                "variant_id": 50320027779355,
+                "price": "900.00",
+                "available": false,
+                "option1": "White",
+                "option2": "XL",
+                "option3": null
+            },
+            {
+                "variant_id": 50320027812123,
+                "price": "900.00",
+                "available": false,
+                "option1": "Black",
+                "option2": "S",
+                "option3": null
+            },
+            {
+                "variant_id": 50320027844891,
+                "price": "900.00",
+                "available": false,
+                "option1": "Black",
+                "option2": "M",
+                "option3": null
+            },
+            {
+                "variant_id": 50320027877659,
+                "price": "900.00",
+                "available": false,
+                "option1": "Black",
+                "option2": "L",
+                "option3": null
+            },
+            {
+                "variant_id": 50320027910427,
+                "price": "900.00",
+                "available": false,
+                "option1": "Black",
+                "option2": "XL",
+                "option3": null
+            }
+        ],
+        "images": [
+            "https://cdn.shopify.com/s/files/1/0887/0982/4795/files/273A9590.jpg?v=1748784917",
+            "https://cdn.shopify.com/s/files/1/0887/0982/4795/files/273A9593.jpg?v=1748784917",
+            "https://cdn.shopify.com/s/files/1/0887/0982/4795/files/273A9596.jpg?v=1748788103",
+            "https://cdn.shopify.com/s/files/1/0887/0982/4795/files/273A9604.jpg?v=1748788103",
+            "https://cdn.shopify.com/s/files/1/0887/0982/4795/files/273A9607.jpg?v=1748788103",
+            "https://cdn.shopify.com/s/files/1/0887/0982/4795/files/273A9610.jpg?v=1748788103",
+            "https://cdn.shopify.com/s/files/1/0887/0982/4795/files/273A9642.jpg?v=1748788103",
+            "https://cdn.shopify.com/s/files/1/0887/0982/4795/files/273A9644.jpg?v=1748788098",
+            "https://cdn.shopify.com/s/files/1/0887/0982/4795/files/273A9647.jpg?v=1748784917",
+            "https://cdn.shopify.com/s/files/1/0887/0982/4795/files/273A9833.jpg?v=1749222865",
+            "https://cdn.shopify.com/s/files/1/0887/0982/4795/files/273A9836.jpg?v=1749222960",
+            "https://cdn.shopify.com/s/files/1/0887/0982/4795/files/273A9838.jpg?v=1749222960"
+        ]
+    },
+    {
+        "id": 10087656292635,
+        "name": "Arcade Sweatshirt",
+        "description": "<p>Get ready to level up with the Arcade Sweatshirt—your ticket to retro-cool comfort. This playful piece brings nostalgic vibes and modern comfort together in one irresistible package. Perfect for game nights, casual outings, or just channeling your inner kid, it's the sweatshirt that sparks conversation. Soft fabric and a relaxed fit make it impossible to take off once you put it on. Fun, functional, and totally you.</p>",
+        "vendor": "Cave",
+        "product_type": "Sweatshirts",
+        "created_at": "2025-12-10T15:19:25+02:00",
+        "handle": "arcade-sweatshirt",
+        "variants": [
+            {
+                "variant_id": 51467466080539,
+                "price": "870.00",
+                "available": true,
+                "option1": "Pink",
+                "option2": "S",
+                "option3": null
+            },
+            {
+                "variant_id": 51467466113307,
+                "price": "870.00",
+                "available": true,
+                "option1": "Pink",
+                "option2": "M",
+                "option3": null
+            },
+            {
+                "variant_id": 51467466146075,
+                "price": "870.00",
+                "available": true,
+                "option1": "Pink",
+                "option2": "L",
+                "option3": null
+            },
+            {
+                "variant_id": 51467466178843,
+                "price": "870.00",
+                "available": true,
+                "option1": "Pink",
+                "option2": "XL",
+                "option3": null
+            }
+        ],
+        "images": [
+            "https://cdn.shopify.com/s/files/1/0887/0982/4795/files/016A8881_c44c716d-96d9-48dc-92d1-00fecbcf0775.jpg?v=1765729830",
+            "https://cdn.shopify.com/s/files/1/0887/0982/4795/files/016A8883_a1ed41b0-e30c-4266-a156-9345b60d3d8d.jpg?v=1765729830",
+            "https://cdn.shopify.com/s/files/1/0887/0982/4795/files/016A8885.jpg?v=1765729830",
+            "https://cdn.shopify.com/s/files/1/0887/0982/4795/files/016A9295.jpg?v=1765729830",
+            "https://cdn.shopify.com/s/files/1/0887/0982/4795/files/016A9296.jpg?v=1765729830",
+            "https://cdn.shopify.com/s/files/1/0887/0982/4795/files/016A9297.jpg?v=1765729830"
+        ]
+    },
+    {
+        "id": 9888392053019,
+        "name": "Asymmetrical Top",
+        "description": null,
+        "vendor": "Elemnts",
+        "product_type": "Tops",
+        "created_at": "2025-05-26T16:07:07+03:00",
+        "handle": "asymmetrical-top",
+        "variants": [
+            {
+                "variant_id": 50317692961051,
+                "price": "440.00",
+                "available": false,
+                "option1": "Blue",
+                "option2": "XS",
+                "option3": null
+            },
+            {
+                "variant_id": 50317692993819,
+                "price": "440.00",
+                "available": false,
+                "option1": "Blue",
+                "option2": "S",
+                "option3": null
+            },
+            {
+                "variant_id": 50317693026587,
+                "price": "440.00",
+                "available": false,
+                "option1": "Blue",
+                "option2": "M",
+                "option3": null
+            },
+            {
+                "variant_id": 50317693059355,
+                "price": "440.00",
+                "available": false,
+                "option1": "Blue",
+                "option2": "L",
+                "option3": null
+            },
+            {
+                "variant_id": 50317692567835,
+                "price": "440.00",
+                "available": true,
+                "option1": "Black",
+                "option2": "XS",
+                "option3": null
+            },
+            {
+                "variant_id": 50317692600603,
+                "price": "440.00",
+                "available": false,
+                "option1": "Black",
+                "option2": "S",
+                "option3": null
+            },
+            {
+                "variant_id": 50317692633371,
+                "price": "440.00",
+                "available": false,
+                "option1": "Black",
+                "option2": "M",
+                "option3": null
+            },
+            {
+                "variant_id": 50317692666139,
+                "price": "440.00",
+                "available": false,
+                "option1": "Black",
+                "option2": "L",
+                "option3": null
+            },
+            {
+                "variant_id": 50317692698907,
+                "price": "440.00",
+                "available": false,
+                "option1": "White",
+                "option2": "XS",
+                "option3": null
+            },
+            {
+                "variant_id": 50317692731675,
+                "price": "440.00",
+                "available": false,
+                "option1": "White",
+                "option2": "S",
+                "option3": null
+            },
+            {
+                "variant_id": 50317692764443,
+                "price": "440.00",
+                "available": false,
+                "option1": "White",
+                "option2": "M",
+                "option3": null
+            },
+            {
+                "variant_id": 50317692797211,
+                "price": "440.00",
+                "available": true,
+                "option1": "White",
+                "option2": "L",
+                "option3": null
+            },
+            {
+                "variant_id": 50317692829979,
+                "price": "440.00",
+                "available": true,
+                "option1": "Rose",
+                "option2": "XS",
+                "option3": null
+            },
+            {
+                "variant_id": 50317692862747,
+                "price": "440.00",
+                "available": true,
+                "option1": "Rose",
+                "option2": "S",
+                "option3": null
+            },
+            {
+                "variant_id": 50317692895515,
+                "price": "440.00",
+                "available": false,
+                "option1": "Rose",
+                "option2": "M",
+                "option3": null
+            },
+            {
+                "variant_id": 50317692928283,
+                "price": "440.00",
+                "available": true,
+                "option1": "Rose",
+                "option2": "L",
+                "option3": null
+            }
+        ],
+        "images": [
+            "https://cdn.shopify.com/s/files/1/0887/0982/4795/files/273A9057.jpg?v=1748778490",
+            "https://cdn.shopify.com/s/files/1/0887/0982/4795/files/273A9058.jpg?v=1748778490",
+            "https://cdn.shopify.com/s/files/1/0887/0982/4795/files/273A9061.jpg?v=1748778490",
+            "https://cdn.shopify.com/s/files/1/0887/0982/4795/files/273A9101.jpg?v=1748778490",
+            "https://cdn.shopify.com/s/files/1/0887/0982/4795/files/273A9102.jpg?v=1748778490",
+            "https://cdn.shopify.com/s/files/1/0887/0982/4795/files/273A9104.jpg?v=1748778490",
+            "https://cdn.shopify.com/s/files/1/0887/0982/4795/files/273A9139.jpg?v=1748778490",
+            "https://cdn.shopify.com/s/files/1/0887/0982/4795/files/273A9141.jpg?v=1748778490",
+            "https://cdn.shopify.com/s/files/1/0887/0982/4795/files/273A9144.jpg?v=1748778490",
+            "https://cdn.shopify.com/s/files/1/0887/0982/4795/files/273A9173.jpg?v=1748778490",
+            "https://cdn.shopify.com/s/files/1/0887/0982/4795/files/273A9175.jpg?v=1748778490"
+        ]
+    },
+    {
+        "id": 10035060637979,
+        "name": "Authentic Hoodie",
+        "description": "<p>The Authentic Hoodie celebrates genuine craftsmanship and honest design, appealing to those who value substance over superficiality. Built with premium materials and thoughtful construction, this piece delivers both comfort and understated elegance. Its straightforward aesthetic makes it a versatile foundation for any wardrobe, seamlessly transitioning from casual moments to styled occasions. An ideal choice for the discerning individual who appreciates authenticity and quality, it stands as a testament to the enduring appeal of well-made essentials that prioritize integrity in design and execution.</p>",
+        "vendor": "Vega",
+        "product_type": "Hoodies",
+        "created_at": "2025-11-02T14:27:27+02:00",
+        "handle": "authentics-hoodie",
+        "variants": [
+            {
+                "variant_id": 51264892076315,
+                "price": "922.00",
+                "available": false,
+                "option1": "Rose",
+                "option2": "XS",
+                "option3": null
+            },
+            {
+                "variant_id": 51264892109083,
+                "price": "922.00",
+                "available": true,
+                "option1": "Rose",
+                "option2": "S",
+                "option3": null
+            },
+            {
+                "variant_id": 51264892141851,
+                "price": "922.00",
+                "available": false,
+                "option1": "Rose",
+                "option2": "M",
+                "option3": null
+            },
+            {
+                "variant_id": 51264892174619,
+                "price": "922.00",
+                "available": false,
+                "option1": "Rose",
+                "option2": "L",
+                "option3": null
+            },
+            {
+                "variant_id": 51264892207387,
+                "price": "922.00",
+                "available": false,
+                "option1": "Rose",
+                "option2": "XL",
+                "option3": null
+            }
+        ],
+        "images": [
+            "https://cdn.shopify.com/s/files/1/0887/0982/4795/files/3H0A8869.jpg?v=1762190545",
+            "https://cdn.shopify.com/s/files/1/0887/0982/4795/files/3H0A8871.jpg?v=1762190579",
+            "https://cdn.shopify.com/s/files/1/0887/0982/4795/files/3H0A8873.jpg?v=1762190613",
+            "https://cdn.shopify.com/s/files/1/0887/0982/4795/files/3H0A8984.jpg?v=1762263864",
+            "https://cdn.shopify.com/s/files/1/0887/0982/4795/files/3H0A8985.jpg?v=1762264108",
+            "https://cdn.shopify.com/s/files/1/0887/0982/4795/files/3H0A8986.jpg?v=1762264159"
+        ]
+    },
+    {
+        "id": 10052004708635,
+        "name": "Authentics Sweater",
+        "description": "<p>Meet your new favorite layer! This knitted sweater combines cozy comfort with a striking printed design that lets your style shine. Perfectly suited for anyone, it's the kind of piece that feels amazing and looks even better. The quality knit construction keeps you warm without the bulk, while the playful print adds personality to every outfit. Throw it on over a tee, pair it with your favorite jeans, or wear it solo—this sweater is endlessly versatile and ready for whatever your day brings. Comfort and cool factor, all wrapped up in one!</p>",
+        "vendor": "Vega",
+        "product_type": "Sweaters",
+        "created_at": "2025-11-17T16:38:36+02:00",
+        "handle": "authentics-sweater",
+        "variants": [
+            {
+                "variant_id": 51340036407579,
+                "price": "965.00",
+                "available": true,
+                "option1": "Off White",
+                "option2": "XS",
+                "option3": null
+            },
+            {
+                "variant_id": 51340036440347,
+                "price": "965.00",
+                "available": true,
+                "option1": "Off White",
+                "option2": "S",
+                "option3": null
+            },
+            {
+                "variant_id": 51340036473115,
+                "price": "965.00",
+                "available": false,
+                "option1": "Off White",
+                "option2": "M",
+                "option3": null
+            },
+            {
+                "variant_id": 51340036505883,
+                "price": "965.00",
+                "available": false,
+                "option1": "Off White",
+                "option2": "L",
+                "option3": null
+            },
+            {
+                "variant_id": 51340036538651,
+                "price": "965.00",
+                "available": false,
+                "option1": "Off White",
+                "option2": "XL",
+                "option3": null
+            },
+            {
+                "variant_id": 51491869425947,
+                "price": "965.00",
+                "available": true,
+                "option1": "Black",
+                "option2": "XS",
+                "option3": null
+            },
+            {
+                "variant_id": 51491869458715,
+                "price": "965.00",
+                "available": true,
+                "option1": "Black",
+                "option2": "S",
+                "option3": null
+            },
+            {
+                "variant_id": 51491869491483,
+                "price": "965.00",
+                "available": true,
+                "option1": "Black",
+                "option2": "M",
+                "option3": null
+            },
+            {
+                "variant_id": 51491869524251,
+                "price": "965.00",
+                "available": true,
+                "option1": "Black",
+                "option2": "L",
+                "option3": null
+            },
+            {
+                "variant_id": 51491869557019,
+                "price": "965.00",
+                "available": false,
+                "option1": "Black",
+                "option2": "XL",
+                "option3": null
+            },
+            {
+                "variant_id": 51492029432091,
+                "price": "965.00",
+                "available": true,
+                "option1": "Pink",
+                "option2": "XS",
+                "option3": null
+            },
+            {
+                "variant_id": 51492029464859,
+                "price": "965.00",
+                "available": true,
+                "option1": "Pink",
+                "option2": "S",
+                "option3": null
+            },
+            {
+                "variant_id": 51492029497627,
+                "price": "965.00",
+                "available": true,
+                "option1": "Pink",
+                "option2": "M",
+                "option3": null
+            },
+            {
+                "variant_id": 51492029530395,
+                "price": "965.00",
+                "available": false,
+                "option1": "Pink",
+                "option2": "L",
+                "option3": null
+            },
+            {
+                "variant_id": 51492029563163,
+                "price": "965.00",
+                "available": false,
+                "option1": "Pink",
+                "option2": "XL",
+                "option3": null
+            }
+        ],
+        "images": [
+            "https://cdn.shopify.com/s/files/1/0887/0982/4795/files/016A8918.jpg?v=1763566835",
+            "https://cdn.shopify.com/s/files/1/0887/0982/4795/files/016A8919.jpg?v=1763566865",
+            "https://cdn.shopify.com/s/files/1/0887/0982/4795/files/016A8920.jpg?v=1763566897",
+            "https://cdn.shopify.com/s/files/1/0887/0982/4795/files/016A9017.jpg?v=1763624826",
+            "https://cdn.shopify.com/s/files/1/0887/0982/4795/files/016A9019.jpg?v=1763624870",
+            "https://cdn.shopify.com/s/files/1/0887/0982/4795/files/016A9020.jpg?v=1763624903",
+            "https://cdn.shopify.com/s/files/1/0887/0982/4795/files/016A9160.jpg?v=1765804702",
+            "https://cdn.shopify.com/s/files/1/0887/0982/4795/files/016A9161.jpg?v=1765804727",
+            "https://cdn.shopify.com/s/files/1/0887/0982/4795/files/016A9162.jpg?v=1765804758",
+            "https://cdn.shopify.com/s/files/1/0887/0982/4795/files/016A8954_897ce34a-85d8-4afe-b797-d53ca406d920.jpg?v=1765810274",
+            "https://cdn.shopify.com/s/files/1/0887/0982/4795/files/016A8956_8dda09b1-c81b-4342-866c-a4db98bb899b.jpg?v=1765810274",
+            "https://cdn.shopify.com/s/files/1/0887/0982/4795/files/016A8958_b6b3830d-8c27-4fb1-9e91-52e86a7a2106.jpg?v=1765810274",
+            "https://cdn.shopify.com/s/files/1/0887/0982/4795/files/016A8984.jpg?v=1765810274",
+            "https://cdn.shopify.com/s/files/1/0887/0982/4795/files/016A8986.jpg?v=1765810274",
+            "https://cdn.shopify.com/s/files/1/0887/0982/4795/files/016A8988.jpg?v=1765810274",
+            "https://cdn.shopify.com/s/files/1/0887/0982/4795/files/016A8742_3ebf2e2f-0d47-43fb-bd84-35dbc0d9781b.jpg?v=1765973637",
+            "https://cdn.shopify.com/s/files/1/0887/0982/4795/files/016A8741.jpg?v=1765973651",
+            "https://cdn.shopify.com/s/files/1/0887/0982/4795/files/016A8743_42d92567-dada-4247-8aa4-28690d4e01c4.jpg?v=1765973651"
+        ]
+    },
+    {
+        "id": 10087656259867,
+        "name": "Awake Sweatshirt",
+        "description": "<p>Rise and shine with the Awake Sweatshirt—your morning motivation wrapped in comfort. Whether you're a coffee devotee or just embracing the day, this sweatshirt gets it. Designed for those who appreciate a little attitude with their coziness, it's the perfect companion for early starts and late nights alike. Soft, durable, and unapologetically bold, it's the piece that makes you smile before you've even had your first sip. Stay awake to the possibilities.</p>",
+        "vendor": "Cave",
+        "product_type": "Sweatshirts",
+        "created_at": "2025-12-10T15:19:24+02:00",
+        "handle": "awake-sweatshirt",
+        "variants": [
+            {
+                "variant_id": 51467465949467,
+                "price": "870.00",
+                "available": true,
+                "option1": "Black",
+                "option2": "S",
+                "option3": null
+            },
+            {
+                "variant_id": 51467465982235,
+                "price": "870.00",
+                "available": true,
+                "option1": "Black",
+                "option2": "M",
+                "option3": null
+            },
+            {
+                "variant_id": 51467466015003,
+                "price": "870.00",
+                "available": true,
+                "option1": "Black",
+                "option2": "L",
+                "option3": null
+            },
+            {
+                "variant_id": 51467466047771,
+                "price": "870.00",
+                "available": true,
+                "option1": "Black",
+                "option2": "XL",
+                "option3": null
+            }
+        ],
+        "images": [
+            "https://cdn.shopify.com/s/files/1/0887/0982/4795/files/016A8852_654f1cf3-6025-4103-a74b-09edf29000e3.jpg?v=1765729270",
+            "https://cdn.shopify.com/s/files/1/0887/0982/4795/files/016A8854.jpg?v=1765729270",
+            "https://cdn.shopify.com/s/files/1/0887/0982/4795/files/016A8856_6c526978-325e-4d26-b822-fdcebf597a50.jpg?v=1765729270",
+            "https://cdn.shopify.com/s/files/1/0887/0982/4795/files/016A9315.jpg?v=1765729270",
+            "https://cdn.shopify.com/s/files/1/0887/0982/4795/files/016A9316.jpg?v=1765729270",
+            "https://cdn.shopify.com/s/files/1/0887/0982/4795/files/016A9317.jpg?v=1765729270"
+        ]
+    },
+    {
+        "id": 9953647690011,
+        "name": "Azure Top",
+        "description": null,
+        "vendor": "Diss&Miss",
+        "product_type": "Tops",
+        "created_at": "2025-08-17T13:57:12+03:00",
+        "handle": "azure-top",
+        "variants": [
+            {
+                "variant_id": 50746239484187,
+                "price": "300.00",
+                "available": false,
+                "option1": "White",
+                "option2": "S",
+                "option3": null
+            },
+            {
+                "variant_id": 50746239516955,
+                "price": "300.00",
+                "available": false,
+                "option1": "White",
+                "option2": "M",
+                "option3": null
+            },
+            {
+                "variant_id": 50746239549723,
+                "price": "300.00",
+                "available": false,
+                "option1": "White",
+                "option2": "L",
+                "option3": null
+            },
+            {
+                "variant_id": 50746239582491,
+                "price": "300.00",
+                "available": false,
+                "option1": "White",
+                "option2": "XL",
+                "option3": null
+            },
+            {
+                "variant_id": 50746240827675,
+                "price": "300.00",
+                "available": false,
+                "option1": "White",
+                "option2": "XS",
+                "option3": null
+            },
+            {
+                "variant_id": 50746239746331,
+                "price": "300.00",
+                "available": false,
+                "option1": "Baby Blue",
+                "option2": "S",
+                "option3": null
+            },
+            {
+                "variant_id": 50746239779099,
+                "price": "300.00",
+                "available": false,
+                "option1": "Baby Blue",
+                "option2": "M",
+                "option3": null
+            },
+            {
+                "variant_id": 50746239811867,
+                "price": "300.00",
+                "available": false,
+                "option1": "Baby Blue",
+                "option2": "L",
+                "option3": null
+            },
+            {
+                "variant_id": 50746239844635,
+                "price": "300.00",
+                "available": true,
+                "option1": "Baby Blue",
+                "option2": "XL",
+                "option3": null
+            },
+            {
+                "variant_id": 50746240958747,
+                "price": "300.00",
+                "available": false,
+                "option1": "Baby Blue",
+                "option2": "XS",
+                "option3": null
+            },
+            {
+                "variant_id": 50746238697755,
+                "price": "300.00",
+                "available": true,
+                "option1": "Kiwi",
+                "option2": "S",
+                "option3": null
+            },
+            {
+                "variant_id": 50746238730523,
+                "price": "300.00",
+                "available": false,
+                "option1": "Kiwi",
+                "option2": "M",
+                "option3": null
+            },
+            {
+                "variant_id": 50746238763291,
+                "price": "300.00",
+                "available": true,
+                "option1": "Kiwi",
+                "option2": "L",
+                "option3": null
+            },
+            {
+                "variant_id": 50746238796059,
+                "price": "300.00",
+                "available": false,
+                "option1": "Kiwi",
+                "option2": "XL",
+                "option3": null
+            },
+            {
+                "variant_id": 50746241122587,
+                "price": "300.00",
+                "available": false,
+                "option1": "Kiwi",
+                "option2": "XS",
+                "option3": null
+            },
+            {
+                "variant_id": 50746239877403,
+                "price": "300.00",
+                "available": false,
+                "option1": "Beige",
+                "option2": "S",
+                "option3": null
+            },
+            {
+                "variant_id": 50746239910171,
+                "price": "300.00",
+                "available": true,
+                "option1": "Beige",
+                "option2": "M",
+                "option3": null
+            },
+            {
+                "variant_id": 50746239942939,
+                "price": "300.00",
+                "available": false,
+                "option1": "Beige",
+                "option2": "L",
+                "option3": null
+            },
+            {
+                "variant_id": 50746239975707,
+                "price": "300.00",
+                "available": true,
+                "option1": "Beige",
+                "option2": "XL",
+                "option3": null
+            },
+            {
+                "variant_id": 50746240893211,
+                "price": "300.00",
+                "available": false,
+                "option1": "Beige",
+                "option2": "XS",
+                "option3": null
+            },
+            {
+                "variant_id": 50746238828827,
+                "price": "300.00",
+                "available": false,
+                "option1": "Burgundy",
+                "option2": "S",
+                "option3": null
+            },
+            {
+                "variant_id": 50746238861595,
+                "price": "300.00",
+                "available": false,
+                "option1": "Burgundy",
+                "option2": "M",
+                "option3": null
+            },
+            {
+                "variant_id": 50746238894363,
+                "price": "300.00",
+                "available": false,
+                "option1": "Burgundy",
+                "option2": "L",
+                "option3": null
+            },
+            {
+                "variant_id": 50746238927131,
+                "price": "300.00",
+                "available": false,
+                "option1": "Burgundy",
+                "option2": "XL",
+                "option3": null
+            },
+            {
+                "variant_id": 50746241057051,
+                "price": "300.00",
+                "available": false,
+                "option1": "Burgundy",
+                "option2": "XS",
+                "option3": null
+            },
+            {
+                "variant_id": 50746239222043,
+                "price": "300.00",
+                "available": false,
+                "option1": "Dark Purple",
+                "option2": "S",
+                "option3": null
+            },
+            {
+                "variant_id": 50746239254811,
+                "price": "300.00",
+                "available": false,
+                "option1": "Dark Purple",
+                "option2": "M",
+                "option3": null
+            },
+            {
+                "variant_id": 50746239287579,
+                "price": "300.00",
+                "available": true,
+                "option1": "Dark Purple",
+                "option2": "L",
+                "option3": null
+            },
+            {
+                "variant_id": 50746239320347,
+                "price": "300.00",
+                "available": false,
+                "option1": "Dark Purple",
+                "option2": "XL",
+                "option3": null
+            },
+            {
+                "variant_id": 50746241155355,
+                "price": "300.00",
+                "available": false,
+                "option1": "Dark Purple",
+                "option2": "XS",
+                "option3": null
+            },
+            {
+                "variant_id": 50746238566683,
+                "price": "300.00",
+                "available": true,
+                "option1": "Dark Grey",
+                "option2": "S",
+                "option3": null
+            },
+            {
+                "variant_id": 50746238599451,
+                "price": "300.00",
+                "available": false,
+                "option1": "Dark Grey",
+                "option2": "M",
+                "option3": null
+            },
+            {
+                "variant_id": 50746238632219,
+                "price": "300.00",
+                "available": true,
+                "option1": "Dark Grey",
+                "option2": "L",
+                "option3": null
+            },
+            {
+                "variant_id": 50746238664987,
+                "price": "300.00",
+                "available": false,
+                "option1": "Dark Grey",
+                "option2": "XL",
+                "option3": null
+            },
+            {
+                "variant_id": 50746241024283,
+                "price": "300.00",
+                "available": false,
+                "option1": "Dark Grey",
+                "option2": "XS",
+                "option3": null
+            },
+            {
+                "variant_id": 50746239353115,
+                "price": "300.00",
+                "available": false,
+                "option1": "Dark Olive",
+                "option2": "S",
+                "option3": null
+            },
+            {
+                "variant_id": 50746239385883,
+                "price": "300.00",
+                "available": false,
+                "option1": "Dark Olive",
+                "option2": "M",
+                "option3": null
+            },
+            {
+                "variant_id": 50746239418651,
+                "price": "300.00",
+                "available": true,
+                "option1": "Dark Olive",
+                "option2": "L",
+                "option3": null
+            },
+            {
+                "variant_id": 50746239451419,
+                "price": "300.00",
+                "available": false,
+                "option1": "Dark Olive",
+                "option2": "XL",
+                "option3": null
+            },
+            {
+                "variant_id": 50746241319195,
+                "price": "300.00",
+                "available": false,
+                "option1": "Dark Olive",
+                "option2": "XS",
+                "option3": null
+            },
+            {
+                "variant_id": 50746240139547,
+                "price": "300.00",
+                "available": true,
+                "option1": "Black",
+                "option2": "S",
+                "option3": null
+            },
+            {
+                "variant_id": 50746240172315,
+                "price": "300.00",
+                "available": true,
+                "option1": "Black",
+                "option2": "M",
+                "option3": null
+            },
+            {
+                "variant_id": 50746240205083,
+                "price": "300.00",
+                "available": true,
+                "option1": "Black",
+                "option2": "L",
+                "option3": null
+            },
+            {
+                "variant_id": 50746240237851,
+                "price": "300.00",
+                "available": true,
+                "option1": "Black",
+                "option2": "XL",
+                "option3": null
+            },
+            {
+                "variant_id": 50746240794907,
+                "price": "300.00",
+                "available": false,
+                "option1": "Black",
+                "option2": "XS",
+                "option3": null
+            },
+            {
+                "variant_id": 50746238959899,
+                "price": "300.00",
+                "available": false,
+                "option1": "Navy",
+                "option2": "S",
+                "option3": null
+            },
+            {
+                "variant_id": 50746238992667,
+                "price": "300.00",
+                "available": false,
+                "option1": "Navy",
+                "option2": "M",
+                "option3": null
+            },
+            {
+                "variant_id": 50746239025435,
+                "price": "300.00",
+                "available": false,
+                "option1": "Navy",
+                "option2": "L",
+                "option3": null
+            },
+            {
+                "variant_id": 50746239058203,
+                "price": "300.00",
+                "available": false,
+                "option1": "Navy",
+                "option2": "XL",
+                "option3": null
+            },
+            {
+                "variant_id": 50746241220891,
+                "price": "300.00",
+                "available": false,
+                "option1": "Navy",
+                "option2": "XS",
+                "option3": null
+            },
+            {
+                "variant_id": 50746239090971,
+                "price": "300.00",
+                "available": false,
+                "option1": "Café",
+                "option2": "S",
+                "option3": null
+            },
+            {
+                "variant_id": 50746239123739,
+                "price": "300.00",
+                "available": false,
+                "option1": "Café",
+                "option2": "M",
+                "option3": null
+            },
+            {
+                "variant_id": 50746239156507,
+                "price": "300.00",
+                "available": false,
+                "option1": "Café",
+                "option2": "L",
+                "option3": null
+            },
+            {
+                "variant_id": 50746239189275,
+                "price": "300.00",
+                "available": false,
+                "option1": "Café",
+                "option2": "XL",
+                "option3": null
+            },
+            {
+                "variant_id": 50746241253659,
+                "price": "300.00",
+                "available": false,
+                "option1": "Café",
+                "option2": "XS",
+                "option3": null
+            },
+            {
+                "variant_id": 50746239615259,
+                "price": "300.00",
+                "available": false,
+                "option1": "Rose",
+                "option2": "S",
+                "option3": null
+            },
+            {
+                "variant_id": 50746239648027,
+                "price": "300.00",
+                "available": false,
+                "option1": "Rose",
+                "option2": "M",
+                "option3": null
+            },
+            {
+                "variant_id": 50746239680795,
+                "price": "300.00",
+                "available": false,
+                "option1": "Rose",
+                "option2": "L",
+                "option3": null
+            },
+            {
+                "variant_id": 50746239713563,
+                "price": "300.00",
+                "available": false,
+                "option1": "Rose",
+                "option2": "XL",
+                "option3": null
+            },
+            {
+                "variant_id": 50746240925979,
+                "price": "300.00",
+                "available": false,
+                "option1": "Rose",
+                "option2": "XS",
+                "option3": null
+            },
+            {
+                "variant_id": 50746240008475,
+                "price": "300.00",
+                "available": true,
+                "option1": "Off White",
+                "option2": "S",
+                "option3": null
+            },
+            {
+                "variant_id": 50746240041243,
+                "price": "300.00",
+                "available": true,
+                "option1": "Off White",
+                "option2": "M",
+                "option3": null
+            },
+            {
+                "variant_id": 50746240074011,
+                "price": "300.00",
+                "available": true,
+                "option1": "Off White",
+                "option2": "L",
+                "option3": null
+            },
+            {
+                "variant_id": 50746240106779,
+                "price": "300.00",
+                "available": false,
+                "option1": "Off White",
+                "option2": "XL",
+                "option3": null
+            },
+            {
+                "variant_id": 50746240991515,
+                "price": "300.00",
+                "available": false,
+                "option1": "Off White",
+                "option2": "XS",
+                "option3": null
+            },
+            {
+                "variant_id": 50746240270619,
+                "price": "300.00",
+                "available": false,
+                "option1": "Baby Pink",
+                "option2": "S",
+                "option3": null
+            },
+            {
+                "variant_id": 50746240303387,
+                "price": "300.00",
+                "available": false,
+                "option1": "Baby Pink",
+                "option2": "M",
+                "option3": null
+            },
+            {
+                "variant_id": 50746240336155,
+                "price": "300.00",
+                "available": false,
+                "option1": "Baby Pink",
+                "option2": "L",
+                "option3": null
+            },
+            {
+                "variant_id": 50746240368923,
+                "price": "300.00",
+                "available": false,
+                "option1": "Baby Pink",
+                "option2": "XL",
+                "option3": null
+            },
+            {
+                "variant_id": 50746241286427,
+                "price": "300.00",
+                "available": false,
+                "option1": "Baby Pink",
+                "option2": "XS",
+                "option3": null
+            },
+            {
+                "variant_id": 50746240401691,
+                "price": "300.00",
+                "available": false,
+                "option1": "Light Purple",
+                "option2": "S",
+                "option3": null
+            },
+            {
+                "variant_id": 50746240434459,
+                "price": "300.00",
+                "available": false,
+                "option1": "Light Purple",
+                "option2": "M",
+                "option3": null
+            },
+            {
+                "variant_id": 50746240467227,
+                "price": "300.00",
+                "available": false,
+                "option1": "Light Purple",
+                "option2": "L",
+                "option3": null
+            },
+            {
+                "variant_id": 50746240499995,
+                "price": "300.00",
+                "available": false,
+                "option1": "Light Purple",
+                "option2": "XL",
+                "option3": null
+            },
+            {
+                "variant_id": 50746241089819,
+                "price": "300.00",
+                "available": false,
+                "option1": "Light Purple",
+                "option2": "XS",
+                "option3": null
+            },
+            {
+                "variant_id": 50746240532763,
+                "price": "300.00",
+                "available": false,
+                "option1": "Red",
+                "option2": "S",
+                "option3": null
+            },
+            {
+                "variant_id": 50746240565531,
+                "price": "300.00",
+                "available": false,
+                "option1": "Red",
+                "option2": "M",
+                "option3": null
+            },
+            {
+                "variant_id": 50746240598299,
+                "price": "300.00",
+                "available": false,
+                "option1": "Red",
+                "option2": "L",
+                "option3": null
+            },
+            {
+                "variant_id": 50746240631067,
+                "price": "300.00",
+                "available": false,
+                "option1": "Red",
+                "option2": "XL",
+                "option3": null
+            },
+            {
+                "variant_id": 50746240860443,
+                "price": "300.00",
+                "available": false,
+                "option1": "Red",
+                "option2": "XS",
+                "option3": null
+            },
+            {
+                "variant_id": 50746240663835,
+                "price": "300.00",
+                "available": false,
+                "option1": "Petroleum",
+                "option2": "S",
+                "option3": null
+            },
+            {
+                "variant_id": 50746240696603,
+                "price": "300.00",
+                "available": false,
+                "option1": "Petroleum",
+                "option2": "M",
+                "option3": null
+            },
+            {
+                "variant_id": 50746240729371,
+                "price": "300.00",
+                "available": false,
+                "option1": "Petroleum",
+                "option2": "L",
+                "option3": null
+            },
+            {
+                "variant_id": 50746240762139,
+                "price": "300.00",
+                "available": false,
+                "option1": "Petroleum",
+                "option2": "XL",
+                "option3": null
+            },
+            {
+                "variant_id": 50746241188123,
+                "price": "300.00",
+                "available": false,
+                "option1": "Petroleum",
+                "option2": "XS",
+                "option3": null
+            }
+        ],
+        "images": [
+            "https://cdn.shopify.com/s/files/1/0887/0982/4795/files/1F3A1818.jpg?v=1755517753",
+            "https://cdn.shopify.com/s/files/1/0887/0982/4795/files/1F3A1820.jpg?v=1755517819",
+            "https://cdn.shopify.com/s/files/1/0887/0982/4795/files/1F3A1822.jpg?v=1755517838",
+            "https://cdn.shopify.com/s/files/1/0887/0982/4795/files/1F3A1930.jpg?v=1755775207",
+            "https://cdn.shopify.com/s/files/1/0887/0982/4795/files/1F3A1932.jpg?v=1755775309",
+            "https://cdn.shopify.com/s/files/1/0887/0982/4795/files/1F3A1933.jpg?v=1755775342",
+            "https://cdn.shopify.com/s/files/1/0887/0982/4795/files/1F3A1964.jpg?v=1755777148",
+            "https://cdn.shopify.com/s/files/1/0887/0982/4795/files/1F3A1965.jpg?v=1755777174",
+            "https://cdn.shopify.com/s/files/1/0887/0982/4795/files/1F3A1967.jpg?v=1755777204",
+            "https://cdn.shopify.com/s/files/1/0887/0982/4795/files/1F3A1969.jpg?v=1755777278",
+            "https://cdn.shopify.com/s/files/1/0887/0982/4795/files/1F3A1970.jpg?v=1755777314",
+            "https://cdn.shopify.com/s/files/1/0887/0982/4795/files/1F3A1971.jpg?v=1755777337",
+            "https://cdn.shopify.com/s/files/1/0887/0982/4795/files/1F3A1980.jpg?v=1755777861",
+            "https://cdn.shopify.com/s/files/1/0887/0982/4795/files/1F3A1982.jpg?v=1755777887",
+            "https://cdn.shopify.com/s/files/1/0887/0982/4795/files/1F3A1983.jpg?v=1755777910",
+            "https://cdn.shopify.com/s/files/1/0887/0982/4795/files/1F3A1999.jpg?v=1755778515",
+            "https://cdn.shopify.com/s/files/1/0887/0982/4795/files/1F3A2000.jpg?v=1755778535",
+            "https://cdn.shopify.com/s/files/1/0887/0982/4795/files/1F3A2002.jpg?v=1756031471",
+            "https://cdn.shopify.com/s/files/1/0887/0982/4795/files/1F3A2007.jpg?v=1756032100",
+            "https://cdn.shopify.com/s/files/1/0887/0982/4795/files/1F3A2009.jpg?v=1756032244",
+            "https://cdn.shopify.com/s/files/1/0887/0982/4795/files/1F3A2010.jpg?v=1756032274",
+            "https://cdn.shopify.com/s/files/1/0887/0982/4795/files/1F3A2038.jpg?v=1756034324",
+            "https://cdn.shopify.com/s/files/1/0887/0982/4795/files/1F3A2040.jpg?v=1756034388",
+            "https://cdn.shopify.com/s/files/1/0887/0982/4795/files/1F3A2041.jpg?v=1756034434",
+            "https://cdn.shopify.com/s/files/1/0887/0982/4795/files/1F3A2146.jpg?v=1756041958",
+            "https://cdn.shopify.com/s/files/1/0887/0982/4795/files/1F3A2147.jpg?v=1756041980",
+            "https://cdn.shopify.com/s/files/1/0887/0982/4795/files/1F3A2148.jpg?v=1756042000"
+        ]
+    }
+]

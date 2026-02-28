@@ -1,0 +1,212 @@
+[
+    {
+        "id": 9773001703707,
+        "name": "017 Denim",
+        "handle": "017-denim",
+        "price": 600.0,
+        "category": "jeans"
+    },
+    {
+        "id": 9741942718747,
+        "name": "018 Denim",
+        "handle": "018-oversized-jeans",
+        "price": 1050.0,
+        "category": "jeans"
+    },
+    {
+        "id": 9889102725403,
+        "name": "101 T-Shirt",
+        "handle": "101-t-shirt",
+        "price": 320.0,
+        "category": "t-shirt"
+    },
+    {
+        "id": 9884243296539,
+        "name": "203 Knitted T-Shirt",
+        "handle": "203-knitted-tshirts",
+        "price": 300.0,
+        "category": "t-shirt"
+    },
+    {
+        "id": 9756346482971,
+        "name": "24/7 Sweatpants",
+        "handle": "24-7-pants",
+        "price": 700.0,
+        "category": "pants"
+    },
+    {
+        "id": 9741943079195,
+        "name": "2501 Denim",
+        "handle": "jeans-pants-2501",
+        "price": 840.0,
+        "category": "jeans"
+    },
+    {
+        "id": 9920609845531,
+        "name": "2566 Women's Denim",
+        "handle": "2566-w-denim",
+        "price": 840.0,
+        "category": "jeans"
+    },
+    {
+        "id": 10087451230491,
+        "name": "2617 Pullover",
+        "handle": "2617-pullover",
+        "price": 552.63,
+        "category": "sweatshirt"
+    },
+    {
+        "id": 10086835781915,
+        "name": "2619 Sweatshirt",
+        "handle": "2619-sweatshirt",
+        "price": 552.63,
+        "category": "sweatshirt"
+    },
+    {
+        "id": 10087594295579,
+        "name": "2620 Hoodie",
+        "handle": "2620-hoodie",
+        "price": 552.63,
+        "category": "hoodie"
+    },
+    {
+        "id": 10086836207899,
+        "name": "2623 Sweatshirt",
+        "handle": "2623-sweatshirt",
+        "price": 552.63,
+        "category": "sweatshirt"
+    },
+    {
+        "id": 9869590364443,
+        "name": "33 Tee",
+        "handle": "33-tee",
+        "price": 770.0,
+        "category": "t-shirt"
+    },
+    {
+        "id": 9889101676827,
+        "name": "401  Long Sleeve Shirt",
+        "handle": "401-long-sleeve-shirt",
+        "price": 1450.0,
+        "category": "t-shirt"
+    },
+    {
+        "id": 9888392249627,
+        "name": "402 Short-Sleeve Shirt",
+        "handle": "402-short-sleeve-shirt",
+        "price": 1400.0,
+        "category": "t-shirt"
+    },
+    {
+        "id": 9741943177499,
+        "name": "90's Washed Denim",
+        "handle": "90s-washed-denim",
+        "price": 1400.0,
+        "category": "jeans"
+    },
+    {
+        "id": 9888391921947,
+        "name": "9004 Denim",
+        "handle": "9004-denim",
+        "price": 600.0,
+        "category": "jeans"
+    },
+    {
+        "id": 10014607868187,
+        "name": "Absolut Sweatshirt",
+        "handle": "absolute-sweater",
+        "price": 800.0,
+        "category": "sweatshirt"
+    },
+    {
+        "id": 10014630773019,
+        "name": "Aesthetic Sweatshirt",
+        "handle": "aesthetic-t-shirt",
+        "price": 526.32,
+        "category": "sweatshirt"
+    },
+    {
+        "id": 9898685268251,
+        "name": "Alexandria T-Shirt",
+        "handle": "alexandria-t-shirt",
+        "price": 1000.0,
+        "category": "t-shirt"
+    },
+    {
+        "id": 9898685628699,
+        "name": "All Star Shorts",
+        "handle": "all-stars-shorts",
+        "price": 800.0,
+        "category": "shorts"
+    },
+    {
+        "id": 9898685661467,
+        "name": "All Star T-Shirt",
+        "handle": "all-stars-t-shirt",
+        "price": 900.0,
+        "category": "t-shirt"
+    },
+    {
+        "id": 10087653998875,
+        "name": "Among Stars Hoodie",
+        "handle": "among-stars-hoodie",
+        "price": 868.42,
+        "category": "hoodie"
+    },
+    {
+        "id": 10087646429467,
+        "name": "Applique Hoodie",
+        "handle": "applique-hoodie",
+        "price": 1000.0,
+        "category": "hoodie"
+    },
+    {
+        "id": 9889101021467,
+        "name": "Arabic T-Shirt",
+        "handle": "arabic-t-shirt",
+        "price": 900.0,
+        "category": "t-shirt"
+    },
+    {
+        "id": 10087656292635,
+        "name": "Arcade Sweatshirt",
+        "handle": "arcade-sweatshirt",
+        "price": 870.0,
+        "category": "sweatshirt"
+    },
+    {
+        "id": 9888392053019,
+        "name": "Asymmetrical Top",
+        "handle": "asymmetrical-top",
+        "price": 440.0,
+        "category": "top"
+    },
+    {
+        "id": 10035060637979,
+        "name": "Authentic Hoodie",
+        "handle": "authentics-hoodie",
+        "price": 922.0,
+        "category": "hoodie"
+    },
+    {
+        "id": 10052004708635,
+        "name": "Authentics Sweater",
+        "handle": "authentics-sweater",
+        "price": 965.0,
+        "category": "sweater"
+    },
+    {
+        "id": 10087656259867,
+        "name": "Awake Sweatshirt",
+        "handle": "awake-sweatshirt",
+        "price": 870.0,
+        "category": "sweatshirt"
+    },
+    {
+        "id": 9953647690011,
+        "name": "Azure Top",
+        "handle": "azure-top",
+        "price": 300.0,
+        "category": "top"
+    }
+]
